@@ -25,7 +25,7 @@ The result report contains 204 ledger rows and 175 implementation names. Ranking
 
 ## Screenshots
 
-**Pending: no browser screenshot capability was available.** results/screenshots lists every archived project and capture status. No screenshot was fabricated.
+Actual browser screenshots are now being archived in results/screenshots. The first batch has 81 JPEG files; see its screenshot_manifest.csv for remaining capture work. See results/PUBLIC_RESULTS.md for confirmed public backtest links and the Strategy Library minimum-trades blocker.
 
 ## Sources
 

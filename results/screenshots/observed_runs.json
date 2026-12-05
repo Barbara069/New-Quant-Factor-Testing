@@ -1,0 +1,146 @@
+[
+  {
+    "project_id": "40268808",
+    "name": "ML LightGBM Validation Selected 2023 2025",
+    "backtest_id": "ce8d107fda5ee980a9c38c3ebe5f83bb",
+    "status": "Completed",
+    "list_row": "806 row  ML LightGBM Validation Selected 2023 2025  Completed 0.017 -0.616 952 2026-12-01 04:52:35",
+    "observed_at": "2026-12-05T21:23:30.813Z"
+  },
+  {
+    "project_id": "40268808",
+    "name": "ML MLP Validation Selected 2023 2025",
+    "backtest_id": "c30321f3094d384425cbdf240ca05125",
+    "status": "Completed",
+    "list_row": "822 row  ML MLP Validation Selected 2023 2025  Completed 0.035 -0.586 2774 2026-12-01 04:52:26",
+    "observed_at": "2026-12-05T21:23:37.254Z"
+  },
+  {
+    "project_id": "40268808",
+    "name": "ML RandomForest Validation Selected 2023 2025",
+    "backtest_id": "",
+    "status": "Completed",
+    "list_row": "838 row  ML RandomForest Validation Selected 2023 2025  Completed 0.001 -1.168 2816 2026-12-01 04:45:08",
+    "observed_at": "2026-12-05T21:23:44.608Z"
+  },
+  {
+    "project_id": "40268808",
+    "name": "ML HistGB Validation Selected 2023 2025",
+    "backtest_id": "ec3092621252df75a1add744b68b7214",
+    "status": "Runtime Error",
+    "list_row": "854 row  ML HistGB Validation Selected 2023 2025  Runtime Error 0 0 0 2026-12-01 04:45:00",
+    "observed_at": "2026-12-05T21:24:15.976Z"
+  },
+  {
+    "project_id": "40268808",
+    "name": "ML ExtraTrees Validation Selected 2023 2025",
+    "backtest_id": "",
+    "status": "Runtime Error",
+    "list_row": "870 row  ML ExtraTrees Validation Selected 2023 2025  Runtime Error 0 0 0 2026-12-01 04:44:50",
+    "observed_at": "2026-12-05T21:24:21.504Z"
+  },
+  {
+    "project_id": "40268808",
+    "name": "ML PLS Validation Selected 2023 2025",
+    "backtest_id": "8d38cd48d391927dd029a2e9a18ff090",
+    "status": "Runtime Error",
+    "list_row": "886 row  ML PLS Validation Selected 2023 2025  Runtime Error 0 0 0 2026-12-01 04:41:35",
+    "observed_at": "2026-12-05T21:24:27.283Z"
+  },
+  {
+    "project_id": "40268808",
+    "name": "ML PCR Validation Selected 2023 2025",
+    "backtest_id": "6b7055daca08ff9755999b520575a3f5",
+    "status": "Runtime Error",
+    "list_row": "910 row  ML PCR Validation Selected 2023 2025  Runtime Error 0 0 0 2026-12-01 04:41:27",
+    "observed_at": "2026-12-05T21:24:34.324Z"
+  },
+  {
+    "project_id": "40268808",
+    "name": "ML ExtraTrees Validation Selected 2023 2025",
+    "backtest_id": "f0521ffc798054ff22514401dfea4fea",
+    "status": "Runtime Error",
+    "list_row": "881 row  ML ExtraTrees Validation Selected 2023 2025  Runtime Error 0 0 0 2026-12-01 04:44:50",
+    "observed_at": "2026-12-05T21:25:52.888Z"
+  },
+  {
+    "project_id": "40268808",
+    "name": "ML Lasso Validation Selected 2023 2025",
+    "backtest_id": "71bbf294e1983c3d560d9ee6ee2b1a65",
+    "status": "Runtime Error",
+    "list_row": "926 row  ML Lasso Validation Selected 2023 2025  Runtime Error 0 0 0 2026-12-01 04:41:19",
+    "observed_at": "2026-12-05T21:25:59.703Z"
+  },
+  {
+    "project_id": "40268808",
+    "name": "ML ElasticNet Validation Selected 2023 2025",
+    "backtest_id": "a0f27f1e37493922a426a5490367f28d",
+    "status": "Runtime Error",
+    "list_row": "942 row  ML ElasticNet Validation Selected 2023 2025  Runtime Error 0 0 0 2026-12-01 04:41:10",
+    "observed_at": "2026-12-05T21:26:05.550Z"
+  },
+  {
+    "project_id": "40268808",
+    "name": "ML Ridge No Early Exit Control 2023 2025",
+    "backtest_id": "bc75b2d9216adc9a29c29f277f579480",
+    "status": "Runtime Error",
+    "list_row": "958 row  ML Ridge No Early Exit Control 2023 2025  Runtime Error 0 0 0 2026-12-01 04:40:42",
+    "observed_at": "2026-12-05T21:26:18.660Z"
+  },
+  {
+    "project_id": "40268808",
+    "name": "ML Ridge Validation Selected 2023 2025",
+    "backtest_id": "771377954089913c124b64265bd02853",
+    "status": "Runtime Error",
+    "list_row": "992 row  ML Ridge Validation Selected 2023 2025  Runtime Error 0 0 0 2026-12-01 04:35:07",
+    "observed_at": "2026-12-05T21:26:32.737Z"
+  },
+  {
+    "project_id": "40268808",
+    "name": "ML OLS Validation Selected 2023 2025",
+    "backtest_id": "57244da3d06eef0a08a8134384feae3e",
+    "status": "Runtime Error",
+    "list_row": "825 row  ML OLS Validation Selected 2023 2025  Runtime Error 0 0 0 2026-12-01 04:34:58",
+    "observed_at": "2026-12-05T21:26:39.097Z"
+  },
+  {
+    "project_id": "40272767",
+    "name": "OpenAP V3 VolumeTrend 2023 2025",
+    "backtest_id": "a39de804700b4195c9c495671e429f8b",
+    "status": "Completed",
+    "list_row": "267 row  OpenAP V3 VolumeTrend 2023 2025  Completed 0 -1.676 945 2026-12-01 06:00:54",
+    "observed_at": "2026-12-05T21:27:11.005Z"
+  },
+  {
+    "project_id": "40272767",
+    "name": "OpenAP V3 MomSeasonShort 2023 2025",
+    "backtest_id": "d30c01fc8a154c67414dce3547848fdb",
+    "status": "Completed",
+    "list_row": "294 row  OpenAP V3 MomSeasonShort 2023 2025  Completed 0.002 -0.996 4919 2026-12-01 06:00:46",
+    "observed_at": "2026-12-05T21:27:16.511Z"
+  },
+  {
+    "project_id": "40272767",
+    "name": "OpenAP V3 Mom12mOffSeason 2023 2025",
+    "backtest_id": "e5c6b4cc5f259681d32099e784a597d2",
+    "status": "Completed",
+    "list_row": "310 row  OpenAP V3 Mom12mOffSeason 2023 2025  Completed 0.063 -0.529 3724 2026-12-01 06:00:37",
+    "observed_at": "2026-12-05T21:27:23.717Z"
+  },
+  {
+    "project_id": "40272767",
+    "name": "OpenAP V3 IntMom 2023 2025",
+    "backtest_id": "6d677df15f01eaad60cc901dba05ba6d",
+    "status": "Completed",
+    "list_row": "326 row  OpenAP V3 IntMom 2023 2025  Completed 0.003 -0.891 3902 2026-12-01 06:00:28",
+    "observed_at": "2026-12-05T21:27:37.352Z"
+  },
+  {
+    "project_id": "40272767",
+    "name": "OpenAP V3 Mom12m 2023 2025",
+    "backtest_id": "10dd4544157b62ca0f1e5615a7bb36db",
+    "status": "Completed",
+    "list_row": "342 row  OpenAP V3 Mom12m 2023 2025  Completed 0.035 -0.609 1567 2026-12-01 06:00:20",
+    "observed_at": "2026-12-05T21:27:46.284Z"
+  }
+]

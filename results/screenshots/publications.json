@@ -1,0 +1,248 @@
+[
+  {
+    "project_id": "39741543",
+    "backtest_id": "c291153495e9a1ce641e6ec70bc68d08",
+    "make_public": "CONFIRMED_MAKE_PRIVATE_CONTROL",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "orders": 78,
+    "reason": "Only backtests with 100 trades or higher can be published."
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "c291153495e9a1ce641e6ec70bc68d08",
+    "name": "Barbara Original Decision Tree 2025",
+    "make_public": "CONFIRMED_PUBLIC",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "metrics": {
+      "Sharpe Ratio": "1.777",
+      "Compounding Annual Return": "48.584%",
+      "Drawdown": "17.000%",
+      "Total Orders": "78",
+      "Net Profit": "48.370%",
+      "Alpha": "0.206",
+      "Beta": "0.893",
+      "Total Fees": "$2092.31"
+    }
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "ba7b5bed19f6494cf1f3dac6b2f7e2dd",
+    "name": "Original lightgbm EW 2025 Both Return Definitions",
+    "make_public": "CONFIRMED_PUBLIC",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "metrics": {
+      "Sharpe Ratio": "1.025",
+      "Compounding Annual Return": "30.806%",
+      "Drawdown": "22.400%",
+      "Total Orders": "78",
+      "Net Profit": "30.678%",
+      "Alpha": "0.088",
+      "Beta": "0.979",
+      "Total Fees": "$1830.61"
+    }
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "c6918e06f1d74d6ada75d594fb8c6eba",
+    "name": "Original xgboost EW 2025 Both Return Definitions",
+    "make_public": "CONFIRMED_PUBLIC",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "metrics": {
+      "Sharpe Ratio": "1.059",
+      "Compounding Annual Return": "30.271%",
+      "Drawdown": "21.400%",
+      "Total Orders": "78",
+      "Net Profit": "30.145%",
+      "Alpha": "0.089",
+      "Beta": "0.906",
+      "Total Fees": "$2725.21"
+    }
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "983d4abf75b4b8f0d354dff4eda58386",
+    "name": "Retrospective Black Rabbit",
+    "make_public": "CONFIRMED_PUBLIC",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "metrics": {
+      "Sharpe Ratio": "1.777",
+      "Compounding Annual Return": "48.584%",
+      "Drawdown": "17.000%",
+      "Total Orders": "78",
+      "Net Profit": "48.370%",
+      "Alpha": "0.206",
+      "Beta": "0.893",
+      "Total Fees": "$2092.31"
+    }
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "4c7b0e8fdefd34a5be371174d082e8f3",
+    "name": "Fat Fluorescent Orange Dog",
+    "make_public": "CONFIRMED_PUBLIC",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "metrics": {
+      "Sharpe Ratio": "1.777",
+      "Compounding Annual Return": "48.584%",
+      "Drawdown": "17.000%",
+      "Total Orders": "78",
+      "Net Profit": "48.370%",
+      "Alpha": "0.206",
+      "Beta": "0.893",
+      "Total Fees": "$2092.31"
+    }
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "fe78ab90ffb560c5123a8f487a0d2b29",
+    "name": "Original Decision Tree EW 2025 Both Return Definitions",
+    "make_public": "CONFIRMED_PUBLIC",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "metrics": {
+      "Sharpe Ratio": "1.777",
+      "Compounding Annual Return": "48.584%",
+      "Drawdown": "17.000%",
+      "Total Orders": "78",
+      "Net Profit": "48.370%",
+      "Alpha": "0.206",
+      "Beta": "0.893",
+      "Total Fees": "$2092.31"
+    }
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "5916f3bce0b53cc47852c3ac8fe344c1",
+    "name": "Decision Tree EW 2025 v2",
+    "make_public": "CONFIRMED_PUBLIC",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "metrics": {
+      "Sharpe Ratio": "1.776",
+      "Compounding Annual Return": "48.460%",
+      "Drawdown": "16.900%",
+      "Total Orders": "78",
+      "Net Profit": "48.246%",
+      "Alpha": "0.205",
+      "Beta": "0.891",
+      "Total Fees": "$2087.13"
+    }
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "2a2d26477c56fe1bd4e61653cf647eea",
+    "name": "XGBoost EW 2025 v2",
+    "make_public": "CONFIRMED_PUBLIC",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "metrics": {
+      "Sharpe Ratio": "1.058",
+      "Compounding Annual Return": "30.196%",
+      "Drawdown": "21.300%",
+      "Total Orders": "78",
+      "Net Profit": "30.071%",
+      "Alpha": "0.089",
+      "Beta": "0.904",
+      "Total Fees": "$2718.46"
+    }
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "b5f79fbb47142d47d345f8ddbb2d955a",
+    "name": "LightGBM EW 2025 v2",
+    "make_public": "CONFIRMED_PUBLIC",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "metrics": {
+      "Sharpe Ratio": "1.024",
+      "Compounding Annual Return": "30.730%",
+      "Drawdown": "22.300%",
+      "Total Orders": "78",
+      "Net Profit": "30.602%",
+      "Alpha": "0.088",
+      "Beta": "0.976",
+      "Total Fees": "$1826.07"
+    }
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "fb568eb885e028b58825af9da5fae12d",
+    "name": "SPY matched holding 2025 v3",
+    "make_public": "NOT_SELECTED",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "metrics": {
+      "Sharpe Ratio": "0.568",
+      "Compounding Annual Return": "17.887%",
+      "Drawdown": "20.000%",
+      "Total Orders": "2",
+      "Net Profit": "17.816%",
+      "Alpha": "-0.001",
+      "Beta": "0.993",
+      "Total Fees": "$170.41"
+    }
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "706c2f82ce8becbb66944a03bdbb44bf",
+    "name": "SPY matched holding 2025 v2",
+    "make_public": "NOT_SELECTED",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "metrics": {
+      "Sharpe Ratio": "0.568",
+      "Compounding Annual Return": "17.887%",
+      "Drawdown": "20.000%",
+      "Total Orders": "2",
+      "Net Profit": "17.816%",
+      "Alpha": "-0.001",
+      "Beta": "0.993",
+      "Total Fees": "$170.41"
+    }
+  },
+  {
+    "project_id": "40256072",
+    "backtest_id": "f68a6f57e7111365bd4965cd03c0d5bd",
+    "name": "V3 LASSO Original Direction 2023 2025",
+    "make_public": "NOT_SELECTED",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "metrics": {
+      "Sharpe Ratio": "0",
+      "Compounding Annual Return": "0%",
+      "Drawdown": "0%",
+      "Total Orders": "0",
+      "Net Profit": "0%",
+      "Alpha": "0",
+      "Beta": "0",
+      "Total Fees": "$0.00"
+    }
+  },
+  {
+    "project_id": "40256430",
+    "backtest_id": "a230789ed4e8df6418a728028149aa25",
+    "name": "Minute Control LASSO 2023 2025",
+    "make_public": "NOT_SELECTED",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "metrics": {
+      "Sharpe Ratio": "0",
+      "Compounding Annual Return": "0%",
+      "Drawdown": "0%",
+      "Total Orders": "0",
+      "Net Profit": "0%",
+      "Alpha": "0",
+      "Beta": "0",
+      "Total Fees": "$0.00"
+    }
+  },
+  {
+    "project_id": "40256430",
+    "backtest_id": "cd34a8e8238a90ad2980f63197ea67c0",
+    "name": "Minute SL10 TP20 Trail10 2023 2025",
+    "make_public": "NOT_SELECTED",
+    "library": "BLOCKED_MINIMUM_100_TRADES",
+    "metrics": {
+      "Sharpe Ratio": "0",
+      "Compounding Annual Return": "0%",
+      "Drawdown": "0%",
+      "Total Orders": "0",
+      "Net Profit": "0%",
+      "Alpha": "0",
+      "Beta": "0",
+      "Total Fees": "$0.00"
+    }
+  }
+]

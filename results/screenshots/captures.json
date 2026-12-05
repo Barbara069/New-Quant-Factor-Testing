@@ -1,0 +1,767 @@
+[
+  {
+    "project_id": "40268808",
+    "backtest_id": "195b239d04e54d8ab7dd25e9ab4ebdae",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/195b239d04e54d8ab7dd25e9ab4ebdae/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML XGBoost; native CAGR 2.226%, drawdown 11.300%, platform Sharpe -0.464",
+    "captured_at": "2026-12-05T21:22:38.702Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "195b239d04e54d8ab7dd25e9ab4ebdae",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/195b239d04e54d8ab7dd25e9ab4ebdae/overview.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML XGBoost completed native chart",
+    "captured_at": "2026-12-05T21:23:06.513Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "ce8d107fda5ee980a9c38c3ebe5f83bb",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/ce8d107fda5ee980a9c38c3ebe5f83bb/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML LightGBM Validation Selected 2023 2025 — Completed",
+    "captured_at": "2026-12-05T21:23:31.998Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "ce8d107fda5ee980a9c38c3ebe5f83bb",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/ce8d107fda5ee980a9c38c3ebe5f83bb/overview.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML LightGBM Validation Selected 2023 2025 — Completed",
+    "captured_at": "2026-12-05T21:23:33.136Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "c30321f3094d384425cbdf240ca05125",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/c30321f3094d384425cbdf240ca05125/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML MLP Validation Selected 2023 2025 — Completed",
+    "captured_at": "2026-12-05T21:23:38.539Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "c30321f3094d384425cbdf240ca05125",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/c30321f3094d384425cbdf240ca05125/overview.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML MLP Validation Selected 2023 2025 — Completed",
+    "captured_at": "2026-12-05T21:23:39.969Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "a9c58bfed0d875a7a5d29471f35956cd",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/a9c58bfed0d875a7a5d29471f35956cd/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML RandomForest completed native statistics",
+    "captured_at": "2026-12-05T21:24:07.544Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "a9c58bfed0d875a7a5d29471f35956cd",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/a9c58bfed0d875a7a5d29471f35956cd/overview.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML RandomForest completed native chart",
+    "captured_at": "2026-12-05T21:24:09.667Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "ec3092621252df75a1add744b68b7214",
+    "kind": "runtime_error",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/ec3092621252df75a1add744b68b7214/runtime_error.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML HistGB Validation Selected 2023 2025 — Runtime Error",
+    "captured_at": "2026-12-05T21:24:16.020Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "",
+    "kind": "runtime_error",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/runtime_error.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML ExtraTrees Validation Selected 2023 2025 — Runtime Error",
+    "captured_at": "2026-12-05T21:24:21.539Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "8d38cd48d391927dd029a2e9a18ff090",
+    "kind": "runtime_error",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/8d38cd48d391927dd029a2e9a18ff090/runtime_error.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML PLS Validation Selected 2023 2025 — Runtime Error",
+    "captured_at": "2026-12-05T21:24:27.324Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "6b7055daca08ff9755999b520575a3f5",
+    "kind": "runtime_error",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/6b7055daca08ff9755999b520575a3f5/runtime_error.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML PCR Validation Selected 2023 2025 — Runtime Error",
+    "captured_at": "2026-12-05T21:24:34.370Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "ec3092621252df75a1add744b68b7214",
+    "kind": "runtime_error",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/ec3092621252df75a1add744b68b7214/runtime_error.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "HistGB missing Object Store positions payload",
+    "captured_at": "2026-12-05T21:25:47.034Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "f0521ffc798054ff22514401dfea4fea",
+    "kind": "runtime_error",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/f0521ffc798054ff22514401dfea4fea/runtime_error.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML ExtraTrees Validation Selected 2023 2025",
+    "captured_at": "2026-12-05T21:25:52.941Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "71bbf294e1983c3d560d9ee6ee2b1a65",
+    "kind": "runtime_error",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/71bbf294e1983c3d560d9ee6ee2b1a65/runtime_error.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML Lasso Validation Selected 2023 2025",
+    "captured_at": "2026-12-05T21:25:59.779Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "a0f27f1e37493922a426a5490367f28d",
+    "kind": "runtime_error",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/a0f27f1e37493922a426a5490367f28d/runtime_error.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML ElasticNet Validation Selected 2023 2025",
+    "captured_at": "2026-12-05T21:26:05.589Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "bc75b2d9216adc9a29c29f277f579480",
+    "kind": "runtime_error",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/bc75b2d9216adc9a29c29f277f579480/runtime_error.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML Ridge No Early Exit Control 2023 2025",
+    "captured_at": "2026-12-05T21:26:18.696Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "",
+    "kind": "backtests_page_2",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/backtests_page_2.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "Backtests list including remaining native errors",
+    "captured_at": "2026-12-05T21:26:23.868Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "771377954089913c124b64265bd02853",
+    "kind": "runtime_error",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/771377954089913c124b64265bd02853/runtime_error.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML Ridge Validation Selected 2023 2025",
+    "captured_at": "2026-12-05T21:26:32.777Z"
+  },
+  {
+    "project_id": "40268808",
+    "backtest_id": "57244da3d06eef0a08a8134384feae3e",
+    "kind": "runtime_error",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268808/57244da3d06eef0a08a8134384feae3e/runtime_error.jpg",
+    "url": "https://www.quantconnect.com/project/40268808/code",
+    "caption": "ML OLS Validation Selected 2023 2025",
+    "captured_at": "2026-12-05T21:26:39.134Z"
+  },
+  {
+    "project_id": "40272767",
+    "backtest_id": "",
+    "kind": "ide",
+    "path": "/tmp/quantconnect_screenshots_20261205/40272767/ide.jpg",
+    "url": "https://www.quantconnect.com/project/40272767/code",
+    "caption": "OpenAP batch source IDE",
+    "captured_at": "2026-12-05T21:27:01.329Z"
+  },
+  {
+    "project_id": "40272767",
+    "backtest_id": "",
+    "kind": "backtests_list",
+    "path": "/tmp/quantconnect_screenshots_20261205/40272767/backtests_list.jpg",
+    "url": "https://www.quantconnect.com/project/40272767/code",
+    "caption": "Native backtest status list",
+    "captured_at": "2026-12-05T21:27:02.417Z"
+  },
+  {
+    "project_id": "40272767",
+    "backtest_id": "a39de804700b4195c9c495671e429f8b",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/40272767/a39de804700b4195c9c495671e429f8b/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/40272767/code",
+    "caption": "OpenAP V3 VolumeTrend 2023 2025",
+    "captured_at": "2026-12-05T21:27:12.140Z"
+  },
+  {
+    "project_id": "40272767",
+    "backtest_id": "a39de804700b4195c9c495671e429f8b",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/40272767/a39de804700b4195c9c495671e429f8b/overview.jpg",
+    "url": "https://www.quantconnect.com/project/40272767/code",
+    "caption": "OpenAP V3 VolumeTrend 2023 2025",
+    "captured_at": "2026-12-05T21:27:13.155Z"
+  },
+  {
+    "project_id": "40272767",
+    "backtest_id": "d30c01fc8a154c67414dce3547848fdb",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/40272767/d30c01fc8a154c67414dce3547848fdb/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/40272767/code",
+    "caption": "OpenAP V3 MomSeasonShort 2023 2025",
+    "captured_at": "2026-12-05T21:27:17.847Z"
+  },
+  {
+    "project_id": "40272767",
+    "backtest_id": "d30c01fc8a154c67414dce3547848fdb",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/40272767/d30c01fc8a154c67414dce3547848fdb/overview.jpg",
+    "url": "https://www.quantconnect.com/project/40272767/code",
+    "caption": "OpenAP V3 MomSeasonShort 2023 2025",
+    "captured_at": "2026-12-05T21:27:19.520Z"
+  },
+  {
+    "project_id": "40272767",
+    "backtest_id": "e5c6b4cc5f259681d32099e784a597d2",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/40272767/e5c6b4cc5f259681d32099e784a597d2/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/40272767/code",
+    "caption": "OpenAP V3 Mom12mOffSeason 2023 2025",
+    "captured_at": "2026-12-05T21:27:25.270Z"
+  },
+  {
+    "project_id": "40272767",
+    "backtest_id": "e5c6b4cc5f259681d32099e784a597d2",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/40272767/e5c6b4cc5f259681d32099e784a597d2/overview.jpg",
+    "url": "https://www.quantconnect.com/project/40272767/code",
+    "caption": "OpenAP V3 Mom12mOffSeason 2023 2025",
+    "captured_at": "2026-12-05T21:27:26.546Z"
+  },
+  {
+    "project_id": "40272767",
+    "backtest_id": "6d677df15f01eaad60cc901dba05ba6d",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/40272767/6d677df15f01eaad60cc901dba05ba6d/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/40272767/code",
+    "caption": "OpenAP V3 IntMom 2023 2025",
+    "captured_at": "2026-12-05T21:27:39.034Z"
+  },
+  {
+    "project_id": "40272767",
+    "backtest_id": "6d677df15f01eaad60cc901dba05ba6d",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/40272767/6d677df15f01eaad60cc901dba05ba6d/overview.jpg",
+    "url": "https://www.quantconnect.com/project/40272767/code",
+    "caption": "OpenAP V3 IntMom 2023 2025",
+    "captured_at": "2026-12-05T21:27:40.532Z"
+  },
+  {
+    "project_id": "40272767",
+    "backtest_id": "10dd4544157b62ca0f1e5615a7bb36db",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/40272767/10dd4544157b62ca0f1e5615a7bb36db/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/40272767/code",
+    "caption": "OpenAP V3 Mom12m 2023 2025",
+    "captured_at": "2026-12-05T21:27:48.055Z"
+  },
+  {
+    "project_id": "40272767",
+    "backtest_id": "10dd4544157b62ca0f1e5615a7bb36db",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/40272767/10dd4544157b62ca0f1e5615a7bb36db/overview.jpg",
+    "url": "https://www.quantconnect.com/project/40272767/code",
+    "caption": "OpenAP V3 Mom12m 2023 2025",
+    "captured_at": "2026-12-05T21:27:49.725Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "",
+    "kind": "ide",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/ide.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Earlier frozen portfolio source IDE",
+    "captured_at": "2026-12-05T21:28:32.935Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "",
+    "kind": "backtests_page_1",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/backtests_page_1.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Historical portfolio backtest list",
+    "captured_at": "2026-12-05T21:28:34.728Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "c291153495e9a1ce641e6ec70bc68d08",
+    "kind": "library_submission_form",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/c291153495e9a1ce641e6ec70bc68d08/library_submission_form.jpg",
+    "url": "https://www.quantconnect.com/strategies",
+    "caption": "Research-only metadata with explicit overfitting and holdout limitations",
+    "captured_at": "2026-12-05T21:31:29.093Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "c291153495e9a1ce641e6ec70bc68d08",
+    "kind": "library_blocked_minimum_trades",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/c291153495e9a1ce641e6ec70bc68d08/library_blocked_minimum_trades.jpg",
+    "url": "https://www.quantconnect.com/strategies",
+    "caption": "Strategy Library rejected: Only backtests with 100 trades or higher can be published.",
+    "captured_at": "2026-12-05T21:32:24.386Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "c291153495e9a1ce641e6ec70bc68d08",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/c291153495e9a1ce641e6ec70bc68d08/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Barbara Original Decision Tree 2025",
+    "captured_at": "2026-12-05T21:33:10.932Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "c291153495e9a1ce641e6ec70bc68d08",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/c291153495e9a1ce641e6ec70bc68d08/overview.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Barbara Original Decision Tree 2025",
+    "captured_at": "2026-12-05T21:33:12.045Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "ba7b5bed19f6494cf1f3dac6b2f7e2dd",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/ba7b5bed19f6494cf1f3dac6b2f7e2dd/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Original lightgbm EW 2025 Both Return Definitions",
+    "captured_at": "2026-12-05T21:33:17.077Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "ba7b5bed19f6494cf1f3dac6b2f7e2dd",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/ba7b5bed19f6494cf1f3dac6b2f7e2dd/overview.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Original lightgbm EW 2025 Both Return Definitions",
+    "captured_at": "2026-12-05T21:33:18.334Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "c6918e06f1d74d6ada75d594fb8c6eba",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/c6918e06f1d74d6ada75d594fb8c6eba/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Original xgboost EW 2025 Both Return Definitions",
+    "captured_at": "2026-12-05T21:33:23.124Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "c6918e06f1d74d6ada75d594fb8c6eba",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/c6918e06f1d74d6ada75d594fb8c6eba/overview.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Original xgboost EW 2025 Both Return Definitions",
+    "captured_at": "2026-12-05T21:33:24.215Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "c291153495e9a1ce641e6ec70bc68d08",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/c291153495e9a1ce641e6ec70bc68d08/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Barbara Original Decision Tree 2025",
+    "captured_at": "2026-12-05T21:33:58.556Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "c291153495e9a1ce641e6ec70bc68d08",
+    "kind": "public_overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/c291153495e9a1ce641e6ec70bc68d08/public_overview.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Barbara Original Decision Tree 2025 - CONFIRMED_PUBLIC",
+    "captured_at": "2026-12-05T21:34:00.634Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "ba7b5bed19f6494cf1f3dac6b2f7e2dd",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/ba7b5bed19f6494cf1f3dac6b2f7e2dd/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Original lightgbm EW 2025 Both Return Definitions",
+    "captured_at": "2026-12-05T21:34:05.833Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "ba7b5bed19f6494cf1f3dac6b2f7e2dd",
+    "kind": "public_overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/ba7b5bed19f6494cf1f3dac6b2f7e2dd/public_overview.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Original lightgbm EW 2025 Both Return Definitions - CONFIRMED_PUBLIC",
+    "captured_at": "2026-12-05T21:34:08.980Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "c6918e06f1d74d6ada75d594fb8c6eba",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/c6918e06f1d74d6ada75d594fb8c6eba/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Original xgboost EW 2025 Both Return Definitions",
+    "captured_at": "2026-12-05T21:34:13.761Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "c6918e06f1d74d6ada75d594fb8c6eba",
+    "kind": "public_overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/c6918e06f1d74d6ada75d594fb8c6eba/public_overview.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Original xgboost EW 2025 Both Return Definitions - CONFIRMED_PUBLIC",
+    "captured_at": "2026-12-05T21:34:16.948Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "983d4abf75b4b8f0d354dff4eda58386",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/983d4abf75b4b8f0d354dff4eda58386/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Retrospective Black Rabbit",
+    "captured_at": "2026-12-05T21:34:48.967Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "983d4abf75b4b8f0d354dff4eda58386",
+    "kind": "public_overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/983d4abf75b4b8f0d354dff4eda58386/public_overview.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Retrospective Black Rabbit - CONFIRMED_PUBLIC",
+    "captured_at": "2026-12-05T21:34:52.426Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "4c7b0e8fdefd34a5be371174d082e8f3",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/4c7b0e8fdefd34a5be371174d082e8f3/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Fat Fluorescent Orange Dog",
+    "captured_at": "2026-12-05T21:34:58.263Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "4c7b0e8fdefd34a5be371174d082e8f3",
+    "kind": "public_overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/4c7b0e8fdefd34a5be371174d082e8f3/public_overview.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Fat Fluorescent Orange Dog - CONFIRMED_PUBLIC",
+    "captured_at": "2026-12-05T21:35:00.612Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "fe78ab90ffb560c5123a8f487a0d2b29",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/fe78ab90ffb560c5123a8f487a0d2b29/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Original Decision Tree EW 2025 Both Return Definitions",
+    "captured_at": "2026-12-05T21:35:07.262Z"
+  },
+  {
+    "project_id": "39741543",
+    "backtest_id": "fe78ab90ffb560c5123a8f487a0d2b29",
+    "kind": "public_overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/39741543/fe78ab90ffb560c5123a8f487a0d2b29/public_overview.jpg",
+    "url": "https://www.quantconnect.com/project/39741543/code",
+    "caption": "Original Decision Tree EW 2025 Both Return Definitions - CONFIRMED_PUBLIC",
+    "captured_at": "2026-12-05T21:35:11.292Z"
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "",
+    "kind": "ide_not_ready",
+    "path": "/tmp/quantconnect_screenshots_20261205/39731655/ide_not_ready.jpg",
+    "url": "https://www.quantconnect.com/project/39731655/code",
+    "caption": "Project environment not ready",
+    "captured_at": "2026-12-05T21:35:55.554Z"
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "",
+    "kind": "ide",
+    "path": "/tmp/quantconnect_screenshots_20261205/39731655/ide.jpg",
+    "url": "https://www.quantconnect.com/project/39731655/code",
+    "caption": "Project source editor",
+    "captured_at": "2026-12-05T21:36:19.813Z"
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "",
+    "kind": "ide",
+    "path": "/tmp/quantconnect_screenshots_20261205/39731655/ide.jpg",
+    "url": "https://www.quantconnect.com/project/39731655/code",
+    "caption": "Project source editor",
+    "captured_at": "2026-12-05T21:36:41.008Z"
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "",
+    "kind": "backtests_list",
+    "path": "/tmp/quantconnect_screenshots_20261205/39731655/backtests_list.jpg",
+    "url": "https://www.quantconnect.com/project/39731655/code",
+    "caption": "Project native backtest list",
+    "captured_at": "2026-12-05T21:36:42.605Z"
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "5916f3bce0b53cc47852c3ac8fe344c1",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/39731655/5916f3bce0b53cc47852c3ac8fe344c1/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/39731655/code",
+    "caption": "Decision Tree EW 2025 v2",
+    "captured_at": "2026-12-05T21:36:53.860Z"
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "5916f3bce0b53cc47852c3ac8fe344c1",
+    "kind": "public_overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/39731655/5916f3bce0b53cc47852c3ac8fe344c1/public_overview.jpg",
+    "url": "https://www.quantconnect.com/project/39731655/code",
+    "caption": "Decision Tree EW 2025 v2 - CONFIRMED_PUBLIC",
+    "captured_at": "2026-12-05T21:36:56.443Z"
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "2a2d26477c56fe1bd4e61653cf647eea",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/39731655/2a2d26477c56fe1bd4e61653cf647eea/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/39731655/code",
+    "caption": "XGBoost EW 2025 v2",
+    "captured_at": "2026-12-05T21:37:01.214Z"
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "2a2d26477c56fe1bd4e61653cf647eea",
+    "kind": "public_overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/39731655/2a2d26477c56fe1bd4e61653cf647eea/public_overview.jpg",
+    "url": "https://www.quantconnect.com/project/39731655/code",
+    "caption": "XGBoost EW 2025 v2 - CONFIRMED_PUBLIC",
+    "captured_at": "2026-12-05T21:37:04.091Z"
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "b5f79fbb47142d47d345f8ddbb2d955a",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/39731655/b5f79fbb47142d47d345f8ddbb2d955a/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/39731655/code",
+    "caption": "LightGBM EW 2025 v2",
+    "captured_at": "2026-12-05T21:37:08.970Z"
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "b5f79fbb47142d47d345f8ddbb2d955a",
+    "kind": "public_overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/39731655/b5f79fbb47142d47d345f8ddbb2d955a/public_overview.jpg",
+    "url": "https://www.quantconnect.com/project/39731655/code",
+    "caption": "LightGBM EW 2025 v2 - CONFIRMED_PUBLIC",
+    "captured_at": "2026-12-05T21:37:12.078Z"
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "fb568eb885e028b58825af9da5fae12d",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/39731655/fb568eb885e028b58825af9da5fae12d/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/39731655/code",
+    "caption": "SPY matched holding 2025 v3",
+    "captured_at": "2026-12-05T21:37:29.392Z"
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "fb568eb885e028b58825af9da5fae12d",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/39731655/fb568eb885e028b58825af9da5fae12d/overview.jpg",
+    "url": "https://www.quantconnect.com/project/39731655/code",
+    "caption": "SPY matched holding 2025 v3 - NOT_SELECTED",
+    "captured_at": "2026-12-05T21:37:31.370Z"
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "706c2f82ce8becbb66944a03bdbb44bf",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/39731655/706c2f82ce8becbb66944a03bdbb44bf/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/39731655/code",
+    "caption": "SPY matched holding 2025 v2",
+    "captured_at": "2026-12-05T21:37:37.926Z"
+  },
+  {
+    "project_id": "39731655",
+    "backtest_id": "706c2f82ce8becbb66944a03bdbb44bf",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/39731655/706c2f82ce8becbb66944a03bdbb44bf/overview.jpg",
+    "url": "https://www.quantconnect.com/project/39731655/code",
+    "caption": "SPY matched holding 2025 v2 - NOT_SELECTED",
+    "captured_at": "2026-12-05T21:37:40.177Z"
+  },
+  {
+    "project_id": "40268485",
+    "backtest_id": "",
+    "kind": "ide",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268485/ide.jpg",
+    "url": "https://www.quantconnect.com/project/40268485/code",
+    "caption": "Project source editor",
+    "captured_at": "2026-12-05T21:37:53.503Z"
+  },
+  {
+    "project_id": "40268485",
+    "backtest_id": "",
+    "kind": "backtests_list",
+    "path": "/tmp/quantconnect_screenshots_20261205/40268485/backtests_list.jpg",
+    "url": "https://www.quantconnect.com/project/40268485/code",
+    "caption": "Project native backtest list",
+    "captured_at": "2026-12-05T21:37:54.931Z"
+  },
+  {
+    "project_id": "40256072",
+    "backtest_id": "",
+    "kind": "ide",
+    "path": "/tmp/quantconnect_screenshots_20261205/40256072/ide.jpg",
+    "url": "https://www.quantconnect.com/project/40256072/code",
+    "caption": "Project source editor",
+    "captured_at": "2026-12-05T21:38:02.191Z"
+  },
+  {
+    "project_id": "40256072",
+    "backtest_id": "",
+    "kind": "ide",
+    "path": "/tmp/quantconnect_screenshots_20261205/40256072/ide.jpg",
+    "url": "https://www.quantconnect.com/project/40256072/code",
+    "caption": "Project source editor",
+    "captured_at": "2026-12-05T21:38:12.244Z"
+  },
+  {
+    "project_id": "40256072",
+    "backtest_id": "",
+    "kind": "backtests_list",
+    "path": "/tmp/quantconnect_screenshots_20261205/40256072/backtests_list.jpg",
+    "url": "https://www.quantconnect.com/project/40256072/code",
+    "caption": "Project native backtest list",
+    "captured_at": "2026-12-05T21:38:13.328Z"
+  },
+  {
+    "project_id": "40256072",
+    "backtest_id": "f68a6f57e7111365bd4965cd03c0d5bd",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/40256072/f68a6f57e7111365bd4965cd03c0d5bd/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/40256072/code",
+    "caption": "V3 LASSO Original Direction 2023 2025",
+    "captured_at": "2026-12-05T21:38:20.954Z"
+  },
+  {
+    "project_id": "40256072",
+    "backtest_id": "f68a6f57e7111365bd4965cd03c0d5bd",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/40256072/f68a6f57e7111365bd4965cd03c0d5bd/overview.jpg",
+    "url": "https://www.quantconnect.com/project/40256072/code",
+    "caption": "V3 LASSO Original Direction 2023 2025 - NOT_SELECTED",
+    "captured_at": "2026-12-05T21:38:22.220Z"
+  },
+  {
+    "project_id": "40256430",
+    "backtest_id": "",
+    "kind": "ide",
+    "path": "/tmp/quantconnect_screenshots_20261205/40256430/ide.jpg",
+    "url": "https://www.quantconnect.com/project/40256430/code",
+    "caption": "Project source editor",
+    "captured_at": "2026-12-05T21:38:56.289Z"
+  },
+  {
+    "project_id": "40256430",
+    "backtest_id": "",
+    "kind": "backtests_list",
+    "path": "/tmp/quantconnect_screenshots_20261205/40256430/backtests_list.jpg",
+    "url": "https://www.quantconnect.com/project/40256430/code",
+    "caption": "Project native backtest list",
+    "captured_at": "2026-12-05T21:38:57.804Z"
+  },
+  {
+    "project_id": "40256430",
+    "backtest_id": "a230789ed4e8df6418a728028149aa25",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/40256430/a230789ed4e8df6418a728028149aa25/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/40256430/code",
+    "caption": "Minute Control LASSO 2023 2025",
+    "captured_at": "2026-12-05T21:39:08.354Z"
+  },
+  {
+    "project_id": "40256430",
+    "backtest_id": "a230789ed4e8df6418a728028149aa25",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/40256430/a230789ed4e8df6418a728028149aa25/overview.jpg",
+    "url": "https://www.quantconnect.com/project/40256430/code",
+    "caption": "Minute Control LASSO 2023 2025 - NOT_SELECTED",
+    "captured_at": "2026-12-05T21:39:09.656Z"
+  },
+  {
+    "project_id": "40256430",
+    "backtest_id": "cd34a8e8238a90ad2980f63197ea67c0",
+    "kind": "statistics",
+    "path": "/tmp/quantconnect_screenshots_20261205/40256430/cd34a8e8238a90ad2980f63197ea67c0/statistics.jpg",
+    "url": "https://www.quantconnect.com/project/40256430/code",
+    "caption": "Minute SL10 TP20 Trail10 2023 2025",
+    "captured_at": "2026-12-05T21:39:13.809Z"
+  },
+  {
+    "project_id": "40256430",
+    "backtest_id": "cd34a8e8238a90ad2980f63197ea67c0",
+    "kind": "overview",
+    "path": "/tmp/quantconnect_screenshots_20261205/40256430/cd34a8e8238a90ad2980f63197ea67c0/overview.jpg",
+    "url": "https://www.quantconnect.com/project/40256430/code",
+    "caption": "Minute SL10 TP20 Trail10 2023 2025 - NOT_SELECTED",
+    "captured_at": "2026-12-05T21:39:15.197Z"
+  },
+  {
+    "project_id": "40255932",
+    "backtest_id": "",
+    "kind": "ide",
+    "path": "/tmp/quantconnect_screenshots_20261205/40255932/ide.jpg",
+    "url": "https://www.quantconnect.com/project/40255932/code",
+    "caption": "Project source editor",
+    "captured_at": "2026-12-05T21:39:41.395Z"
+  },
+  {
+    "project_id": "40255932",
+    "backtest_id": "",
+    "kind": "backtests_list",
+    "path": "/tmp/quantconnect_screenshots_20261205/40255932/backtests_list.jpg",
+    "url": "https://www.quantconnect.com/project/40255932/code",
+    "caption": "Project native backtest list",
+    "captured_at": "2026-12-05T21:39:43.449Z"
+  },
+  {
+    "project_id": "38981678",
+    "backtest_id": "",
+    "kind": "ide",
+    "path": "/tmp/quantconnect_screenshots_20261205/38981678/ide.jpg",
+    "url": "https://www.quantconnect.com/project/38981678/code",
+    "caption": "Project source editor",
+    "captured_at": "2026-12-05T21:40:12.596Z"
+  },
+  {
+    "project_id": "38981678",
+    "backtest_id": "",
+    "kind": "backtests_list",
+    "path": "/tmp/quantconnect_screenshots_20261205/38981678/backtests_list.jpg",
+    "url": "https://www.quantconnect.com/project/38981678/code",
+    "caption": "Project native backtest list",
+    "captured_at": "2026-12-05T21:40:14.427Z"
+  }
+]

@@ -1,12 +1,12 @@
-project_id,project_name,IDE_url,requested,status,reason
-40268808,Barbara V3 - Corrected ML Grid - All Available Factors and Trading,https://www.quantconnect.com/project/40268808/code,IDE + backtest/results pages,NOT_CAPTURED,Browser screenshot capability unavailable; no image fabricated.
-40272767,Barbara V3 - OpenAP Untested Factor Audit - Price Batch 1,https://www.quantconnect.com/project/40272767/code,IDE + backtest/results pages,NOT_CAPTURED,Browser screenshot capability unavailable; no image fabricated.
-40268485,Barbara V3 - Reference Template and Initial ML Audit,https://www.quantconnect.com/project/40268485/code,IDE + backtest/results pages,NOT_CAPTURED,Browser screenshot capability unavailable; no image fabricated.
-40256072,Barbara V3 - Inventory151 Audit - Available37 FF6 WalkForward LASSO,https://www.quantconnect.com/project/40256072/code,IDE + backtest/results pages,NOT_CAPTURED,Browser screenshot capability unavailable; no image fabricated.
-40256430,Barbara V3 - Inventory37 FF6 LASSO - Entry Exit Risk,https://www.quantconnect.com/project/40256430/code,IDE + backtest/results pages,NOT_CAPTURED,Browser screenshot capability unavailable; no image fabricated.
-40255932,All Factor LASSO Strategy,https://www.quantconnect.com/project/40255932/code,IDE + backtest/results pages,NOT_CAPTURED,Browser screenshot capability unavailable; no image fabricated.
-38981678,V3 - Clone of Factor Research Template,https://www.quantconnect.com/project/38981678/code,IDE + backtest/results pages,NOT_CAPTURED,Browser screenshot capability unavailable; no image fabricated.
-39741543,Barbara Optimization V3 Clone,https://www.quantconnect.com/project/39741543/code,IDE + backtest/results pages,NOT_CAPTURED,Browser screenshot capability unavailable; no image fabricated.
-39731655,Barbara Optimization Top3 - Frozen 2024,https://www.quantconnect.com/project/39731655/code,IDE + backtest/results pages,NOT_CAPTURED,Browser screenshot capability unavailable; no image fabricated.
-38585145,Factor Research Template v3,https://www.quantconnect.com/project/38585145/code,IDE + backtest/results pages,NOT_CAPTURED,Browser screenshot capability unavailable; no image fabricated.
-37643139,Crypto Factor Research,https://www.quantconnect.com/project/37643139/code,IDE + backtest/results pages,NOT_CAPTURED,Browser screenshot capability unavailable; no image fabricated.
+project_id,project_name,IDE_url,IDE_captured,JPEG_files,capture_status
+40268808,Barbara V3 - Corrected ML Grid - All Available Factors and Trading,https://www.quantconnect.com/project/40268808/code,True,21,CAPTURED_BATCH_IN_PROGRESS
+40272767,Barbara V3 - OpenAP Untested Factor Audit - Price Batch 1,https://www.quantconnect.com/project/40272767/code,True,12,CAPTURED_BATCH_IN_PROGRESS
+40268485,Barbara V3 - Reference Template and Initial ML Audit,https://www.quantconnect.com/project/40268485/code,True,2,CAPTURED_BATCH_IN_PROGRESS
+40256072,Barbara V3 - Inventory151 Audit - Available37 FF6 WalkForward LASSO,https://www.quantconnect.com/project/40256072/code,True,4,CAPTURED_BATCH_IN_PROGRESS
+40256430,Barbara V3 - Inventory37 FF6 LASSO - Entry Exit Risk,https://www.quantconnect.com/project/40256430/code,True,6,CAPTURED_BATCH_IN_PROGRESS
+40255932,All Factor LASSO Strategy,https://www.quantconnect.com/project/40255932/code,True,2,CAPTURED_BATCH_IN_PROGRESS
+38981678,V3 - Clone of Factor Research Template,https://www.quantconnect.com/project/38981678/code,True,2,CAPTURED_BATCH_IN_PROGRESS
+39741543,Barbara Optimization V3 Clone,https://www.quantconnect.com/project/39741543/code,True,19,CAPTURED_BATCH_IN_PROGRESS
+39731655,Barbara Optimization Top3 - Frozen 2024,https://www.quantconnect.com/project/39731655/code,True,13,CAPTURED_BATCH_IN_PROGRESS
+38585145,Factor Research Template v3,https://www.quantconnect.com/project/38585145/code,False,0,PENDING_CAPTURE
+37643139,Crypto Factor Research,https://www.quantconnect.com/project/37643139/code,False,0,PENDING_CAPTURE
