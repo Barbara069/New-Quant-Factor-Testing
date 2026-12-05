@@ -1,0 +1,1238 @@
+#,date,who,name,kind,source,data,constructor args,compute,IC t-stat,spread t-stat,alpha t-stat,IC best 6-month t-stat,spread best 6-month t-stat,alpha best 6-month t-stat,largest correlation (factor),sessions,rows passed,notes,backtest link,10-20% spread t-stat,20-30% spread t-stat
+1,2026-10-12,Derek,fundamental_gross_profitability,linked,Novy-Marx 2013,Fundamental: gross profit over twelve months / total assets,"start=datetime(2015, 1, 1)",not recorded,2.164,-0.245,-0.540,,,,0.316 (fundamental_earning_yield),2785,1
+2,2026-10-12,Derek,technical_fifty_two_week_high,linked,George & Hwang 2004,daily closes: close / highest close of 252 sessions,"start=datetime(2015, 1, 1)",not recorded,1.505,-1.618,-0.577,,,,-0.881 (technical_volatility_21d),2785,0
+3,2026-10-12,Derek,technical_max_21d,linked,"Bali, Cakici & Whitelaw 2011",daily closes: largest daily return of 21 sessions,"start=datetime(2015, 1, 1)",not recorded,-0.462,1.752,1.091,,,,0.964 (technical_volatility_21d),2785,0
+4,2026-10-12,Derek,fundamental_asset_growth_annual,linked,"Cooper, Gulen & Schill 2008","Fundamental: total assets, change over 252 sessions","start=datetime(2015, 1, 1)",not recorded,1.710,-0.858,-2.228,,,,0.265 (market_m2_growth_1m),2558,1,"A second run with other code gave IC 1.980, spread -0.401, alpha -2.211."
+5,2026-10-12,Derek,alternative_finra_short_interest_days_to_cover,linked,FINRA's own attribute,FINRAShortInterest: daystocover,"start=datetime(2015, 1, 1)",not recorded,-2.518,-1.884,-0.482,,,,0.882 (alternative_finra_short_sale_volume_short_volume_ratio_sma_21d),2098,0,The data begins 2018-01-10 and `start` was left at 2015.
+6,2026-10-12,Derek,technical_return_21d,linked,Jegadeesh 1990,daily closes: return over 21 sessions,"start=datetime(2015, 1, 1)",not recorded,-1.488,-1.664,0.133,,,,0.890 (technical_mfi_21d),2785,0
+7,2026-10-12,Derek,market_term_spread_10y_2y,unlinked,Estrella & Hardouvelis 1991,USTreasuryYieldCurveRate: tenyear - twoyear,"start=datetime(2015, 1, 1)",not recorded,0.959,0.850,2.937,,,,0.772 (alternative_finra_short_sale_volume_short_volume_ratio_sma_21d),2785,0
+8,2026-10-12,Derek,fundamental_accruals,linked,Sloan 1996,Fundamental: (net income - operating cash flow) over twelve months / total assets,"start=datetime(2015, 1, 1)",not recorded,-0.327,-2.249,-1.775,,,,0.386 (fundamental_earning_yield),2785,1
+9,2026-10-12,Derek,market_vix_contango,unlinked,Simon & Campasano 2014,VIXCentralContango: contango_f2_minus_f1,"start=datetime(2015, 1, 1)",not recorded,0.678,1.361,1.209,,,,-0.779 (alternative_finra_short_sale_volume_short_volume_ratio_sma_21d),2785,0
+10,2026-10-12,Derek,market_credit_spread_high_yield,unlinked,Ilmanen 2011,Fred: BAMLH0A0HYM2,"start=datetime(2015, 1, 1)",not recorded,-1.262,0.168,-0.595,,,,-0.893 (alternative_finra_short_sale_volume_short_volume_ratio_sma_21d),721,0,The series gave only 721 sessions.
+11,2026-10-13,Derek,technical_internal_bar_strength,linked,Pagonidis 2014,daily bars: (close - low) / (high - low) of the session,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    # Internal bar strength (Pagonidis 2014): where the close sits in the session's range, from 0 at the low to 1 at the high.
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    return (closes - lows) / (highs - lows)",-2.406,-1.829,-0.258,,,,0.431 (technical_roc_1d),2786,1,"Claude Code run 1. Sessions: IC 2786, spread 2778, alpha 1915. Only the copy check passed."
+12,2026-10-13,Derek,technical_open_volume_correlation_10d,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#6",daily bars: -1 * correlation of open and volume over 10 sessions,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    # Alpha#6 of Kakushadze (2016), ""101 Formulaic Alphas"": -1 * correlation(open, volume, 10).
+    opens = research.opens[research.symbols]
+    volumes = research.volumes[research.symbols]
+    correlations = opens.rolling(10).corr(volumes)
+    # A window in which the open or the volume never changes has no correlation.
+    return -correlations.replace([np.inf, -np.inf], np.nan)",not tested,not tested,not tested,,,,not tested,-,-,"Claude Code run 1. NOT TESTED, and not because of the factor: after the first test the research session shut down and could not be started again (eight tries, each ""Session creation failed: Not Found""). The body was written into the factor cell and never ran, so this factor has had no test."
+13,2026-10-13,Derek,technical_open_volume_correlation_10d,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#6",daily bars: -1 * correlation of open and volume over 10 sessions,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    # Alpha#6 of Kakushadze (2016), ""101 Formulaic Alphas"": -1 * correlation(open, volume, 10).
+    opens = research.opens[research.symbols]
+    volumes = research.volumes[research.symbols]
+    correlations = opens.rolling(10).corr(volumes)
+    # A window in which the open or the volume never changes has no correlation.
+    return -correlations.replace([np.inf, -np.inf], np.nan)",0.224,0.885,-0.510,,,,-0.869 (technical_mfi_21d),2786,0,"Claude Code run 2. First test of the factor that row 12 could not run; same body. Sessions: IC 2786, spread 2786, alpha 1916. No row passed."
+14,2026-10-13,Derek,market_gold,unlinked,"Baur & Lucey 2010, ""Is Gold a Hedge or a Safe Haven?""",Oanda CFD XAUUSD: daily close,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    # Gold as a hedge and safe haven for stocks (Baur & Lucey 2010): the daily close of spot gold in US dollars.
+    gold = qb.add_cfd(""XAUUSD"", Resolution.DAILY, Market.OANDA).symbol
+    closes = qb.history(gold, research.data_start, research.data_end, Resolution.DAILY)[""close""].droplevel(""symbol"")
+    return closes.tz_localize(str(qb.securities[gold].exchange.hours.time_zone))",0.622,-0.251,1.815,,,,-0.772 (technical_illiquidity),2786,0,"Claude Code run 2. Sessions: IC 2786, spread 2786, alpha 1916. No row passed. The dates the XAUUSD history covers were not inspected."
+15,2026-10-14,Derek,technical_alpha101_001,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#1",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    returns = closes / closes.shift(1) - 1
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def stddev(x, d):
+        return x.rolling(d).std()
+    def ts_argmax(x, d):                         # which of the past d days held the maximum: 1 is the oldest, d is today
+        best, position = x.shift(d - 1), x.shift(d - 1) * 0 + 1
+        for days_ago in range(d - 2, -1, -1):
+            is_higher = x.shift(days_ago) > best
+            best, position = best.where(~is_higher, x.shift(days_ago)), position.where(~is_higher, d - days_ago)
+        return position.where(x.notna().rolling(d).sum() == d)
+    def choose(condition, if_true, if_false):    # the paper's ""condition ? if_true : if_false""
+        return pd.DataFrame(np.where(condition, if_true, if_false), index=closes.index, columns=closes.columns)
+
+    alpha = rank(ts_argmax(choose(returns < 0, stddev(returns, 20), closes) ** 2.0, 5)) - 0.5
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",-2.876,-0.338,0.806,,,,0.349 (technical_roc_1d),2787,1,"Claude Code run 4, from alpha101.md. Sessions: IC 2787, spread 439, alpha 299 (the factor takes only five values, so the deciles often tie). Only the copy check passed."
+16,2026-10-14,Derek,technical_alpha101_002,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#2",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delta(x, d):
+        return x - x.shift(d)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+
+    alpha = -1 * correlation(rank(delta(np.log(volumes), 2)), rank((closes - opens) / opens), 6)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",2.587,-0.524,0.542,,,,0.918 (alternative_finra_short_sale_volume_short_volume_ratio_sma_21d),2787,0,"Claude Code run 4, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 1947. No row passed; the IC's sign differs from the spread's. The cell warned ""divide by zero encountered in log"" (days with zero volume)."
+17,2026-10-14,Derek,technical_alpha101_003,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#3",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+
+    alpha = -1 * correlation(rank(opens), rank(volumes), 10)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",0.02,0.662,0.971,,,,-0.236 (technical_mfi_21d),2787,1,"Claude Code run 4, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917. Only the copy check passed."
+18,2026-10-14,Derek,technical_alpha101_004,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#4",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+
+    alpha = -1 * ts_rank(rank(lows), 9)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",2.414,1.372,0.546,,,,-0.270 (technical_roc_1d),2787,1,"Claude Code run 4, from alpha101.md. Sessions: IC 2787, spread 2273, alpha 1553 (the factor takes few distinct values, so the deciles sometimes tie). Only the copy check passed."
+19,2026-10-14,Derek,technical_alpha101_007,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#7",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def delta(x, d):
+        return x - x.shift(d)
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+    def choose(condition, if_true, if_false):    # the paper's ""condition ? if_true : if_false""
+        return pd.DataFrame(np.where(condition, if_true, if_false), index=closes.index, columns=closes.columns)
+
+    alpha = choose(adv(20) < volumes, (-1 * ts_rank(delta(closes, 7).abs(), 60)) * np.sign(delta(closes, 7)), -1 * 1)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",3.211,-0.182,0.591,,,,-0.633 (technical_mfi_21d),2786,1,"Claude Code run 5, from alpha101.md. Sessions: IC 2786, spread 83, alpha 65, copy check 83 (most stocks sit at -1, so the deciles usually tie). Only the copy check passed; the IC's t-stat passed 3 but its sign differs from the spread's."
+20,2026-10-14,Derek,technical_alpha101_008,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#8",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    closes = research.closes[research.symbols]
+    returns = closes / closes.shift(1) - 1
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delay(x, d):
+        return x.shift(d)
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+
+    alpha = -1 * rank((ts_sum(opens, 5) * ts_sum(returns, 5)) - delay(ts_sum(opens, 5) * ts_sum(returns, 5), 10))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",2.249,1.545,0.862,,,,-0.236 (technical_roc_1d),2787,1,"Claude Code run 5, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+21,2026-10-14,Derek,technical_alpha101_009,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#9",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+
+    def delta(x, d):
+        return x - x.shift(d)
+    def ts_min(x, d):                            # also the paper's min(x, d)
+        return x.rolling(d).min()
+    def ts_max(x, d):                            # also the paper's max(x, d)
+        return x.rolling(d).max()
+    def choose(condition, if_true, if_false):    # the paper's ""condition ? if_true : if_false""
+        return pd.DataFrame(np.where(condition, if_true, if_false), index=closes.index, columns=closes.columns)
+
+    alpha = choose(0 < ts_min(delta(closes, 1), 5), delta(closes, 1), choose(ts_max(delta(closes, 1), 5) < 0, delta(closes, 1), -1 * delta(closes, 1)))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",4.152,2.163,-1.207,,,,-0.557 (technical_roc_1d),2787,2,"Claude Code run 5, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. The IC and the copy check passed; the spread and the alpha did not."
+22,2026-10-14,Derek,technical_alpha101_010,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#10",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delta(x, d):
+        return x - x.shift(d)
+    def ts_min(x, d):                            # also the paper's min(x, d)
+        return x.rolling(d).min()
+    def ts_max(x, d):                            # also the paper's max(x, d)
+        return x.rolling(d).max()
+    def choose(condition, if_true, if_false):    # the paper's ""condition ? if_true : if_false""
+        return pd.DataFrame(np.where(condition, if_true, if_false), index=closes.index, columns=closes.columns)
+
+    alpha = rank(choose(0 < ts_min(delta(closes, 1), 4), delta(closes, 1), choose(ts_max(delta(closes, 1), 4) < 0, delta(closes, 1), -1 * delta(closes, 1))))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",3.543,1.061,-2.086,,,,-0.496 (technical_roc_1d),2787,2,"Claude Code run 5, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. The IC and the copy check passed; the spread and the alpha did not."
+23,2026-10-14,Derek,technical_alpha101_012,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#12",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+
+    def delta(x, d):
+        return x - x.shift(d)
+
+    alpha = np.sign(delta(volumes, 1)) * (-1 * delta(closes, 1))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",3.435,0.846,-1.323,,,,-0.295 (technical_roc_1d),2787,2,"Claude Code run 5, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. The IC and the copy check passed; the spread and the alpha did not."
+24,2026-10-14,Derek,technical_alpha101_013,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#13",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def covariance(x, y, d):
+        return x.rolling(d).cov(y)
+
+    alpha = -1 * rank(covariance(rank(closes), rank(volumes), 5))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",1.696,1.6,0.537,,,,-0.222 (technical_roc_1d),2787,1,"Claude Code run 5, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+25,2026-10-14,Derek,technical_alpha101_014,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#14",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    returns = closes / closes.shift(1) - 1
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delta(x, d):
+        return x - x.shift(d)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+
+    alpha = (-1 * rank(delta(returns, 3))) * correlation(opens, volumes, 10)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",-0.349,1.064,-0.252,,,,-0.886 (alternative_finra_short_sale_volume_short_volume_ratio_sma_21d),2787,0,"Claude Code run 5, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 1947. No row passed; five dataset factors were at or past 0.7."
+26,2026-10-14,Derek,technical_alpha101_015,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#15",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+
+    alpha = -1 * ts_sum(rank(correlation(rank(highs), rank(volumes), 3)), 3)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",1.707,1.214,-0.164,,,,-0.910 (alternative_finra_short_sale_volume_short_volume_ratio_sma_21d),2787,0,"Claude Code run 5, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 1947. No row passed; six dataset factors were at or past 0.7."
+27,2026-10-14,Derek,technical_alpha101_016,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#16",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def covariance(x, y, d):
+        return x.rolling(d).cov(y)
+
+    alpha = -1 * rank(covariance(rank(highs), rank(volumes), 5))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",2.055,1.761,1.188,,,,-0.200 (technical_mfi_21d),2787,1,"Claude Code run 5, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+28,2026-10-14,Derek,technical_alpha101_017,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#17",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delta(x, d):
+        return x - x.shift(d)
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+
+    alpha = ((-1 * rank(ts_rank(closes, 10))) * rank(delta(delta(closes, 1), 1))) * rank(ts_rank(volumes / adv(20), 5))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",3.422,2.388,-0.018,,,,-0.506 (technical_roc_1d),2787,2,"Claude Code run 5, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. The IC and the copy check passed; the spread and the alpha did not."
+29,2026-10-14,Derek,technical_alpha101_018,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#18",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    closes = research.closes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def stddev(x, d):
+        return x.rolling(d).std()
+
+    alpha = -1 * rank((stddev((closes - opens).abs(), 5) + (closes - opens)) + correlation(closes, opens, 10))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",4.223,3.359,1.859,,,,-0.458 (technical_roc_1d),2787,3,"Claude Code run 5, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. The IC, the spread and the copy check passed; the alpha did not."
+30,2026-10-14,Derek,technical_alpha101_019,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#19",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    returns = closes / closes.shift(1) - 1
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delay(x, d):
+        return x.shift(d)
+    def delta(x, d):
+        return x - x.shift(d)
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+
+    alpha = (-1 * np.sign((closes - delay(closes, 7)) + delta(closes, 7))) * (1 + rank(1 + ts_sum(returns, 250)))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",2.733,2.308,1.415,,,,-0.240 (technical_roc_1d),2787,1,"Claude Code run 5, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+31,2026-10-14,Derek,technical_alpha101_020,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#20",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delay(x, d):
+        return x.shift(d)
+
+    alpha = ((-1 * rank(opens - delay(highs, 1))) * rank(opens - delay(closes, 1))) * rank(opens - delay(lows, 1))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",0.671,1.552,-1.138,,,,-0.411 (technical_roc_1d),2787,1,"Claude Code run 5, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+32,2026-10-14,Derek,technical_alpha101_021,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#21",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def stddev(x, d):
+        return x.rolling(d).std()
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+    def choose(condition, if_true, if_false):    # the paper's ""condition ? if_true : if_false""
+        return pd.DataFrame(np.where(condition, if_true, if_false), index=closes.index, columns=closes.columns)
+
+    alpha = choose(((ts_sum(closes, 8) / 8) + stddev(closes, 8)) < (ts_sum(closes, 2) / 2), -1 * 1, choose((ts_sum(closes, 2) / 2) < ((ts_sum(closes, 8) / 8) - stddev(closes, 8)), 1, choose((1 < (volumes / adv(20))) | ((volumes / adv(20)) == 1), 1, -1 * 1)))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",not tested,not tested,not tested,,,,not tested,-,-,"Claude Code run 5, from alpha101.md. NOT TESTED: `compute` ran, but `research.test` stopped before printing the table with `LinAlgError: Singular matrix` in `AdmissionTests.spanning_alpha` (`np.linalg.inv(regressors.T @ regressors)`). The formula takes only the values -1 and 1, so the top and bottom tenths almost always tie and the decile spread exists on too few sessions for the regression on the dataset's factors. The body is the formula as printed, so there was no mistake to fix, and it was not run again."
+33,2026-10-14,Derek,technical_alpha101_022,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#22",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delta(x, d):
+        return x - x.shift(d)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def stddev(x, d):
+        return x.rolling(d).std()
+
+    alpha = -1 * (delta(correlation(highs, volumes, 5), 5) * rank(stddev(closes, 20)))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",1.603,1.199,0.705,,,,-0.076 (technical_roc_1d),2787,1,"Claude Code run 5, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+34,2026-10-14,Derek,technical_alpha101_023,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#23",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    closes = research.closes[research.symbols]
+
+    def delta(x, d):
+        return x - x.shift(d)
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+    def choose(condition, if_true, if_false):    # the paper's ""condition ? if_true : if_false""
+        return pd.DataFrame(np.where(condition, if_true, if_false), index=closes.index, columns=closes.columns)
+
+    alpha = choose((ts_sum(highs, 20) / 20) < highs, -1 * delta(highs, 2), 0)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",2.491,2.362,1.033,,,,-0.295 (technical_roc_1d),2787,1,"Claude Code run 5, from alpha101.md. Sessions: IC 2787, spread 2786, alpha 1916, copy check 2786. Only the copy check passed."
+35,2026-10-14,Derek,technical_alpha101_024,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#24",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+
+    def delay(x, d):
+        return x.shift(d)
+    def delta(x, d):
+        return x - x.shift(d)
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+    def ts_min(x, d):                            # also the paper's min(x, d)
+        return x.rolling(d).min()
+    def choose(condition, if_true, if_false):    # the paper's ""condition ? if_true : if_false""
+        return pd.DataFrame(np.where(condition, if_true, if_false), index=closes.index, columns=closes.columns)
+
+    alpha = choose(((delta(ts_sum(closes, 100) / 100, 100) / delay(closes, 100)) < 0.05) | ((delta(ts_sum(closes, 100) / 100, 100) / delay(closes, 100)) == 0.05), -1 * (closes - ts_min(closes, 100)), -1 * delta(closes, 3))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",3.733,1.956,0.064,,,,0.378 (technical_mom_12m_off_season),2787,2,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. The IC and the copy check passed; the spread and the alpha did not. technical_mom_12m also had 0.378."
+36,2026-10-14,Derek,technical_alpha101_026,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#26",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def ts_max(x, d):                            # also the paper's max(x, d)
+        return x.rolling(d).max()
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+
+    alpha = -1 * ts_max(correlation(ts_rank(volumes, 5), ts_rank(highs, 5), 5), 3)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",2.53,1.282,2.032,,,,-0.313 (technical_mfi_21d),2787,1,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+37,2026-10-14,Derek,technical_alpha101_028,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#28",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def scale(x, a=1):                           # rescaled across the day's members so the absolute values sum to a
+        x = x.where(members)
+        return x.div(x.abs().sum(axis=1), axis=0) * a
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+
+    alpha = scale((correlation(adv(20), lows, 5) + ((highs + lows) / 2)) - closes)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",3.093,2.32,0.573,,,,-0.390 (technical_roc_1d),2776,2,"Claude Code run 6, from alpha101.md. Sessions: IC 2776, spread 2776, alpha 1910, copy check 2776 (11 fewer than most entries; the cause was not inspected). The IC and the copy check passed; the spread and the alpha did not."
+38,2026-10-14,Derek,technical_alpha101_029,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#29",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    returns = closes / closes.shift(1) - 1
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def scale(x, a=1):                           # rescaled across the day's members so the absolute values sum to a
+        x = x.where(members)
+        return x.div(x.abs().sum(axis=1), axis=0) * a
+    def delay(x, d):
+        return x.shift(d)
+    def delta(x, d):
+        return x - x.shift(d)
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+    def ts_product(x, d):                        # the paper's product(x, d)
+        result = x
+        for days_ago in range(1, d):
+            result = result * x.shift(days_ago)
+        return result
+    def ts_min(x, d):                            # also the paper's min(x, d)
+        return x.rolling(d).min()
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+
+    alpha = ts_min(ts_product(rank(rank(scale(np.log(ts_sum(ts_min(rank(rank(-1 * rank(delta(closes - 1, 5)))), 2), 1))))), 1), 5) + ts_rank(delay(-1 * returns, 6), 5)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",1.035,1.713,1.227,,,,-0.829 (technical_mfi_21d),2787,0,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. No row passed; four dataset factors were at or past 0.7."
+39,2026-10-14,Derek,technical_alpha101_030,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#30",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delay(x, d):
+        return x.shift(d)
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+
+    alpha = ((1.0 - rank((np.sign(closes - delay(closes, 1)) + np.sign(delay(closes, 1) - delay(closes, 2))) + np.sign(delay(closes, 2) - delay(closes, 3)))) * ts_sum(volumes, 5)) / ts_sum(volumes, 20)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",2.822,3.081,1.501,,,,-0.336 (technical_roc_1d),2787,2,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. The spread and the copy check passed; the IC and the alpha did not."
+40,2026-10-14,Derek,technical_alpha101_031,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#31",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def scale(x, a=1):                           # rescaled across the day's members so the absolute values sum to a
+        x = x.where(members)
+        return x.div(x.abs().sum(axis=1), axis=0) * a
+    def delta(x, d):
+        return x - x.shift(d)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def decay_linear(x, d):                      # weights from d for today down to 1, rescaled to sum to 1
+        return sum((d - days_ago) * x.shift(days_ago) for days_ago in range(d)) / (d * (d + 1) / 2)
+
+    alpha = (rank(rank(rank(decay_linear(-1 * rank(rank(delta(closes, 10))), 10)))) + rank(-1 * delta(closes, 3))) + np.sign(scale(correlation(adv(20), lows, 12)))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",1.578,1.924,-0.002,,,,-0.884 (technical_mfi_21d),2787,0,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. No row passed; four dataset factors were at or past 0.7."
+41,2026-10-14,Derek,technical_alpha101_033,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#33",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    closes = research.closes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+
+    alpha = rank(-1 * ((1 - (opens / closes)) ** 1))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",4.157,2.981,0.688,,,,-0.546 (technical_roc_1d),2787,2,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. The IC and the copy check passed; the spread (2.981) and the alpha did not."
+42,2026-10-14,Derek,technical_alpha101_034,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#34",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    returns = closes / closes.shift(1) - 1
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delta(x, d):
+        return x - x.shift(d)
+    def stddev(x, d):
+        return x.rolling(d).std()
+
+    alpha = rank((1 - rank(stddev(returns, 2) / stddev(returns, 5))) + (1 - rank(delta(closes, 1))))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",4.629,4.426,2.311,,,,-0.505 (technical_roc_1d),2787,3,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. The IC, the spread and the copy check passed; the alpha did not."
+43,2026-10-14,Derek,technical_alpha101_035,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#35",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    returns = closes / closes.shift(1) - 1
+
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+
+    alpha = (ts_rank(volumes, 32) * (1 - ts_rank((closes + highs) - lows, 16))) * (1 - ts_rank(returns, 32))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",3.297,3.289,0.891,,,,-0.484 (technical_roc_1d),2787,3,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2196, alpha 1505, copy check 2196 (the factor takes few distinct values, so the deciles sometimes tie). The IC, the spread and the copy check passed; the alpha did not."
+44,2026-10-14,Derek,technical_alpha101_037,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#37",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    closes = research.closes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delay(x, d):
+        return x.shift(d)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+
+    alpha = rank(correlation(delay(opens - closes, 1), closes, 200)) + rank(opens - closes)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",4.078,1.832,0.249,,,,-0.407 (technical_roc_1d),2787,2,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. The IC and the copy check passed; the spread and the alpha did not."
+45,2026-10-14,Derek,technical_alpha101_038,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#38",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    closes = research.closes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+
+    alpha = (-1 * rank(ts_rank(closes, 10))) * rank(closes / opens)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",4.04,3.348,1.209,,,,-0.547 (technical_roc_1d),2787,3,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. The IC, the spread and the copy check passed; the alpha did not."
+46,2026-10-14,Derek,technical_alpha101_039,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#39",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    returns = closes / closes.shift(1) - 1
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delta(x, d):
+        return x - x.shift(d)
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+    def decay_linear(x, d):                      # weights from d for today down to 1, rescaled to sum to 1
+        return sum((d - days_ago) * x.shift(days_ago) for days_ago in range(d)) / (d * (d + 1) / 2)
+
+    alpha = (-1 * rank(delta(closes, 7) * (1 - rank(decay_linear(volumes / adv(20), 9))))) * (1 + rank(ts_sum(returns, 250)))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",1.285,1.61,1.55,,,,-0.314 (technical_mfi_21d),2787,1,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+47,2026-10-14,Derek,technical_alpha101_040,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#40",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def stddev(x, d):
+        return x.rolling(d).std()
+
+    alpha = (-1 * rank(stddev(highs, 10))) * correlation(highs, volumes, 10)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",1.376,1.444,1.015,,,,-0.274 (technical_mfi_21d),2787,1,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+48,2026-10-14,Derek,technical_alpha101_043,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#43",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def delta(x, d):
+        return x - x.shift(d)
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+
+    alpha = ts_rank(volumes / adv(20), 20) * ts_rank(-1 * delta(closes, 7), 8)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",2.737,1.885,0.355,,,,0.317 (technical_volume_z_21d),2787,1,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2768, alpha 1905, copy check 2768. Only the copy check passed."
+49,2026-10-14,Derek,technical_alpha101_044,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#44",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+
+    alpha = -1 * correlation(highs, rank(volumes), 5)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",3.337,1.478,0.568,,,,-0.205 (technical_mfi_21d),2787,2,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. The IC and the copy check passed; the spread and the alpha did not."
+50,2026-10-14,Derek,technical_alpha101_045,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#45",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delay(x, d):
+        return x.shift(d)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+
+    alpha = -1 * ((rank(ts_sum(delay(closes, 5), 20) / 20) * correlation(closes, volumes, 2)) * rank(correlation(ts_sum(closes, 5), ts_sum(closes, 20), 2)))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",2.706,0.316,-0.666,,,,-0.150 (technical_roc_1d),2787,1,"Claude Code run 6, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+51,2026-10-14,Derek,technical_alpha101_046,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#46",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+
+    def delay(x, d):
+        return x.shift(d)
+    def choose(condition, if_true, if_false):    # the paper's ""condition ? if_true : if_false""
+        return pd.DataFrame(np.where(condition, if_true, if_false), index=closes.index, columns=closes.columns)
+
+    alpha = choose(0.25 < (((delay(closes, 20) - delay(closes, 10)) / 10) - ((delay(closes, 10) - closes) / 10)), -1 * 1, choose((((delay(closes, 20) - delay(closes, 10)) / 10) - ((delay(closes, 10) - closes) / 10)) < 0, 1, (-1 * 1) * (closes - delay(closes, 1))))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",3.302,1.819,0.83,,,,-0.342 (technical_roc_1d),2787,2,"Claude Code run 7, from alpha101.md. Sessions: IC 2787, spread 2513, alpha 1784, copy check 2513. The IC and the copy check passed; the spread and the alpha did not."
+52,2026-10-14,Derek,technical_alpha101_049,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#49",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+
+    def delay(x, d):
+        return x.shift(d)
+    def choose(condition, if_true, if_false):    # the paper's ""condition ? if_true : if_false""
+        return pd.DataFrame(np.where(condition, if_true, if_false), index=closes.index, columns=closes.columns)
+
+    alpha = choose((((delay(closes, 20) - delay(closes, 10)) / 10) - ((delay(closes, 10) - closes) / 10)) < (-1 * 0.1), 1, (-1 * 1) * (closes - delay(closes, 1)))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",4.324,2.388,0.488,,,,-0.481 (technical_roc_1d),2787,2,"Claude Code run 7, from alpha101.md. Sessions: IC 2787, spread 2749, alpha 1899, copy check 2749. The IC and the copy check passed; the spread and the alpha did not."
+53,2026-10-14,Derek,technical_alpha101_051,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#51",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+
+    def delay(x, d):
+        return x.shift(d)
+    def choose(condition, if_true, if_false):    # the paper's ""condition ? if_true : if_false""
+        return pd.DataFrame(np.where(condition, if_true, if_false), index=closes.index, columns=closes.columns)
+
+    alpha = choose((((delay(closes, 20) - delay(closes, 10)) / 10) - ((delay(closes, 10) - closes) / 10)) < (-1 * 0.05), 1, (-1 * 1) * (closes - delay(closes, 1)))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",4.147,2.507,0.497,,,,-0.469 (technical_roc_1d),2787,2,"Claude Code run 7, from alpha101.md. Sessions: IC 2787, spread 2745, alpha 1898, copy check 2745. The IC and the copy check passed; the spread and the alpha did not."
+54,2026-10-14,Derek,technical_alpha101_052,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#52",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    returns = closes / closes.shift(1) - 1
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delay(x, d):
+        return x.shift(d)
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+    def ts_min(x, d):                            # also the paper's min(x, d)
+        return x.rolling(d).min()
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+
+    alpha = (((-1 * ts_min(lows, 5)) + delay(ts_min(lows, 5), 5)) * rank((ts_sum(returns, 240) - ts_sum(returns, 20)) / 220)) * ts_rank(volumes, 5)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",2.534,2.417,1.852,,,,-0.267 (technical_mfi_21d),2787,1,"Claude Code run 7, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+55,2026-10-14,Derek,technical_alpha101_053,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#53",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+
+    def delta(x, d):
+        return x - x.shift(d)
+
+    alpha = -1 * delta(((closes - lows) - (highs - closes)) / (closes - lows), 9)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",1.227,1.078,0.354,,,,-0.305 (technical_roc_1d),2787,1,"Claude Code run 7, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+56,2026-10-14,Derek,technical_alpha101_054,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#54",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+
+    alpha = (-1 * ((lows - closes) * (opens ** 5))) / ((lows - highs) * (closes ** 5))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",1.99,1.363,0.297,,,,-0.342 (technical_roc_1d),2787,1,"Claude Code run 7, from alpha101.md. Sessions: IC 2787, spread 2781, alpha 1917, copy check 2781. Only the copy check passed."
+57,2026-10-14,Derek,technical_alpha101_055,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#55",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def ts_min(x, d):                            # also the paper's min(x, d)
+        return x.rolling(d).min()
+    def ts_max(x, d):                            # also the paper's max(x, d)
+        return x.rolling(d).max()
+
+    alpha = -1 * correlation(rank((closes - ts_min(lows, 12)) / (ts_max(highs, 12) - ts_min(lows, 12))), rank(volumes), 6)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",1.684,-1.047,-0.717,,,,-0.271 (technical_volume_z_21d),2787,1,"Claude Code run 7, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+58,2026-10-14,Derek,technical_alpha101_060,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#60",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def scale(x, a=1):                           # rescaled across the day's members so the absolute values sum to a
+        x = x.where(members)
+        return x.div(x.abs().sum(axis=1), axis=0) * a
+    def ts_argmax(x, d):                         # which of the past d days held the maximum: 1 is the oldest, d is today
+        best, position = x.shift(d - 1), x.shift(d - 1) * 0 + 1
+        for days_ago in range(d - 2, -1, -1):
+            is_higher = x.shift(days_ago) > best
+            best, position = best.where(~is_higher, x.shift(days_ago)), position.where(~is_higher, d - days_ago)
+        return position.where(x.notna().rolling(d).sum() == d)
+
+    alpha = 0 - (1 * ((2 * scale(rank((((closes - lows) - (highs - closes)) / (highs - lows)) * volumes))) - scale(rank(ts_argmax(closes, 10)))))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",1.391,-0.798,-1.114,,,,0.848 (alternative_finra_short_sale_volume_short_volume_ratio_sma_21d),2787,0,"Claude Code run 7, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 1947. No row passed; five dataset factors were at or past 0.7."
+59,2026-10-14,Derek,technical_alpha101_068,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#68",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delta(x, d):
+        return x - x.shift(d)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+
+    alpha = (ts_rank(correlation(rank(highs), rank(adv(15)), 8), 13) < rank(delta((closes * 0.518371) + (lows * (1 - 0.518371)), 1))).astype(float) * -1
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",not tested,not tested,not tested,,,,not tested,-,-,"Claude Code run 7, from alpha101.md. NOT TESTED: `compute` ran, but `research.test` stopped before printing the table with `LinAlgError: Singular matrix` in `AdmissionTests.spanning_alpha` (`np.linalg.inv(regressors.T @ regressors)`), as Alpha#21 did in row 32. The formula takes only the values 0 and -1, so the top and bottom tenths tie on most sessions. The body is the formula as printed, so there was no mistake to fix, and it was not run again."
+60,2026-10-14,Derek,technical_alpha101_085,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#85",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+
+    alpha = rank(correlation((highs * 0.876703) + (closes * (1 - 0.876703)), adv(30), 9)) ** rank(correlation(ts_rank((highs + lows) / 2, 3), ts_rank(volumes, 10), 7))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",1.482,-0.172,0.133,,,,-0.227 (technical_volume_z_21d),2787,1,"Claude Code run 7, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+61,2026-10-14,Derek,technical_alpha101_088,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#88",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def decay_linear(x, d):                      # weights from d for today down to 1, rescaled to sum to 1
+        return sum((d - days_ago) * x.shift(days_ago) for days_ago in range(d)) / (d * (d + 1) / 2)
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+
+    alpha = np.minimum(rank(decay_linear((rank(opens) + rank(lows)) - (rank(highs) + rank(closes)), 8)), ts_rank(decay_linear(correlation(ts_rank(closes, 8), ts_rank(adv(60), 20), 8), 6), 2))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",1.476,0.536,1.567,,,,-0.619 (technical_volatility_21d),2787,1,"Claude Code run 7, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed."
+62,2026-10-14,Derek,technical_alpha101_092,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#92",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def decay_linear(x, d):                      # weights from d for today down to 1, rescaled to sum to 1
+        return sum((d - days_ago) * x.shift(days_ago) for days_ago in range(d)) / (d * (d + 1) / 2)
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+
+    alpha = np.minimum(ts_rank(decay_linear(((((highs + lows) / 2) + closes) < (lows + opens)).astype(float), 14), 18), ts_rank(decay_linear(correlation(rank(lows), rank(adv(30)), 7), 6), 6))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",1.751,2.593,1.581,,,,-0.203 (technical_roc_1d),2787,1,"Claude Code run 7, from alpha101.md. Sessions: IC 2787, spread 1992, alpha 1377, copy check 1992 (the factor takes few distinct values, so the deciles sometimes tie). Only the copy check passed."
+63,2026-10-14,Derek,technical_alpha101_095,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#95",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+    def ts_min(x, d):                            # also the paper's min(x, d)
+        return x.rolling(d).min()
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+
+    alpha = (rank(opens - ts_min(opens, 12)) < ts_rank(rank(correlation(ts_sum((highs + lows) / 2, 19), ts_sum(adv(40), 19), 12)) ** 5, 11)).astype(float)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",not tested,not tested,not tested,,,,not tested,-,-,"Claude Code run 7, from alpha101.md. NOT TESTED: `compute` ran, but `research.test` stopped before printing the table with `LinAlgError: Singular matrix` in `AdmissionTests.spanning_alpha` (`np.linalg.inv(regressors.T @ regressors)`), as Alpha#21 (row 32) and Alpha#68 (row 59) did. The formula takes only the values 0 and 1, so the top and bottom tenths tie on most sessions. The body is the formula as printed, so there was no mistake to fix, and it was not run again."
+64,2026-10-14,Derek,technical_alpha101_099,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#99",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+
+    alpha = (rank(correlation(ts_sum((highs + lows) / 2, 19), ts_sum(adv(60), 19), 8)) < rank(correlation(lows, volumes, 6))).astype(float) * -1
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",not tested,not tested,not tested,,,,not tested,-,-,"Claude Code run 7, from alpha101.md. NOT TESTED: `compute` ran, but `research.test` stopped before printing the table with `LinAlgError: Singular matrix` in `AdmissionTests.spanning_alpha` (`np.linalg.inv(regressors.T @ regressors)`), as Alpha#21, #68 and #95 did (rows 32, 59, 63). The formula takes only the values 0 and -1, so the top and bottom tenths tie on most sessions. The body is the formula as printed, so there was no mistake to fix, and it was not run again."
+65,2026-10-14,Derek,technical_alpha101_101,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#101",daily bars,"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+
+    alpha = (closes - opens) / ((highs - lows) + .001)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",-3.532,-2.205,-0.133,,,,0.516 (technical_roc_1d),2787,2,"Claude Code run 7, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. The IC and the copy check passed; the spread and the alpha did not."
+66,2026-10-14,Derek,technical_alpha101_048,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#48",daily bars; Fundamental: asset_classification.morningstar_industry_code (IndClass.subindustry),"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def delay(x, d):
+        return x.shift(d)
+    def delta(x, d):
+        return x - x.shift(d)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+    def indneutralize(x, groups):                # x minus its average over the day's members in the same group
+        values = x.where(members & groups.notna()).to_numpy(dtype=float)
+        codes = groups.to_numpy(dtype=float)
+        demeaned = np.full(values.shape, np.nan)
+        for row in range(len(values)):
+            has_value = ~np.isnan(values[row])
+            if has_value.any():
+                _, group_of_stock = np.unique(codes[row, has_value], return_inverse=True)
+                group_means = np.bincount(group_of_stock, weights=values[row, has_value]) / np.bincount(group_of_stock)
+                demeaned[row, has_value] = values[row, has_value] - group_means[group_of_stock]
+        return pd.DataFrame(demeaned, index=x.index, columns=x.columns)
+    def morningstar(read):                       # a Morningstar value for each stock on each day, on the bars' clock; `read` takes it from a stock's fundamentals
+        wanted = set(research.symbols)
+        universe = qb.add_universe(lambda fundamentals: [fundamental.symbol for fundamental in fundamentals])
+        values_by_time = {}
+        for (_, time), fundamentals in qb.universe_history(universe, research.universe_times[0] - timedelta(days=7), research.data_end).items():
+            values_by_time[time] = {fundamental.symbol: read(fundamental) for fundamental in fundamentals if fundamental.symbol in wanted}
+        values = pd.DataFrame.from_dict(values_by_time, orient=""index"").sort_index().reindex(columns=research.symbols).astype(float).replace(0, np.nan)
+        # A row holds what was known at its time, so a session takes the first row at or after its close. Sessions before the first row take that row.
+        return values.reindex(closes.index, method=""bfill"")
+
+    subindustries = morningstar(lambda fundamental: fundamental.asset_classification.morningstar_industry_code)
+    alpha = indneutralize((correlation(delta(closes, 1), delta(delay(closes, 1), 1), 250) * delta(closes, 1)) / closes, subindustries) / ts_sum((delta(closes, 1) / delay(closes, 1)) ** 2, 250)
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",0.06,-0.907,-2.09,,,,-0.165 (technical_roc_1d),2787,1,"Claude Code run 8, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed. The `morningstar` lines from the list ran unchanged (checked first with the ""inspecting data"" device)."
+67,2026-10-14,Derek,technical_alpha101_056,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#56",daily bars; Fundamental: market_cap (cap),"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    returns = closes / closes.shift(1) - 1
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def ts_sum(x, d):                            # the paper's sum(x, d)
+        return x.rolling(d).sum()
+    def morningstar(read):                       # a Morningstar value for each stock on each day, on the bars' clock; `read` takes it from a stock's fundamentals
+        wanted = set(research.symbols)
+        universe = qb.add_universe(lambda fundamentals: [fundamental.symbol for fundamental in fundamentals])
+        values_by_time = {}
+        for (_, time), fundamentals in qb.universe_history(universe, research.universe_times[0] - timedelta(days=7), research.data_end).items():
+            values_by_time[time] = {fundamental.symbol: read(fundamental) for fundamental in fundamentals if fundamental.symbol in wanted}
+        values = pd.DataFrame.from_dict(values_by_time, orient=""index"").sort_index().reindex(columns=research.symbols).astype(float).replace(0, np.nan)
+        # A row holds what was known at its time, so a session takes the first row at or after its close. Sessions before the first row take that row.
+        return values.reindex(closes.index, method=""bfill"")
+
+    caps = morningstar(lambda fundamental: fundamental.market_cap)
+    alpha = 0 - (1 * (rank(ts_sum(returns, 10) / ts_sum(ts_sum(returns, 2), 3)) * rank(returns * caps)))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",3.969,2.915,-0.058,,,,-0.503 (technical_roc_1d),2787,2,"Claude Code run 8, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. The IC and the copy check passed; the spread and the alpha did not."
+68,2026-10-14,Derek,technical_alpha101_080,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#80",daily bars; Fundamental: asset_classification.morningstar_industry_group_code (IndClass.industry),"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    highs = research.highs[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delta(x, d):
+        return x - x.shift(d)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+    def indneutralize(x, groups):                # x minus its average over the day's members in the same group
+        values = x.where(members & groups.notna()).to_numpy(dtype=float)
+        codes = groups.to_numpy(dtype=float)
+        demeaned = np.full(values.shape, np.nan)
+        for row in range(len(values)):
+            has_value = ~np.isnan(values[row])
+            if has_value.any():
+                _, group_of_stock = np.unique(codes[row, has_value], return_inverse=True)
+                group_means = np.bincount(group_of_stock, weights=values[row, has_value]) / np.bincount(group_of_stock)
+                demeaned[row, has_value] = values[row, has_value] - group_means[group_of_stock]
+        return pd.DataFrame(demeaned, index=x.index, columns=x.columns)
+    def morningstar(read):                       # a Morningstar value for each stock on each day, on the bars' clock; `read` takes it from a stock's fundamentals
+        wanted = set(research.symbols)
+        universe = qb.add_universe(lambda fundamentals: [fundamental.symbol for fundamental in fundamentals])
+        values_by_time = {}
+        for (_, time), fundamentals in qb.universe_history(universe, research.universe_times[0] - timedelta(days=7), research.data_end).items():
+            values_by_time[time] = {fundamental.symbol: read(fundamental) for fundamental in fundamentals if fundamental.symbol in wanted}
+        values = pd.DataFrame.from_dict(values_by_time, orient=""index"").sort_index().reindex(columns=research.symbols).astype(float).replace(0, np.nan)
+        # A row holds what was known at its time, so a session takes the first row at or after its close. Sessions before the first row take that row.
+        return values.reindex(closes.index, method=""bfill"")
+
+    industries = morningstar(lambda fundamental: fundamental.asset_classification.morningstar_industry_group_code)
+    alpha = (rank(np.sign(delta(indneutralize((opens * 0.868128) + (highs * (1 - 0.868128)), industries), 4))) ** ts_rank(correlation(highs, adv(10), 5), 5)) * -1
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",-0.056,-0.163,-1.026,,,,-0.070 (technical_mfi_21d),2787,1,"Claude Code run 8, from alpha101.md. Sessions: IC 2787, spread 2419, alpha 1649, copy check 2419 (the factor takes few distinct values, so the deciles sometimes tie). Only the copy check passed. Day counts cut as the list says: 4.04545 to 4, 5.11456 to 5, 5.53756 to 5."
+69,2026-10-14,Derek,technical_alpha101_082,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#82",daily bars; Fundamental: asset_classification.morningstar_sector_code (IndClass.sector),"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    opens = research.opens[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def delta(x, d):
+        return x - x.shift(d)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def decay_linear(x, d):                      # weights from d for today down to 1, rescaled to sum to 1
+        return sum((d - days_ago) * x.shift(days_ago) for days_ago in range(d)) / (d * (d + 1) / 2)
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+    def indneutralize(x, groups):                # x minus its average over the day's members in the same group
+        values = x.where(members & groups.notna()).to_numpy(dtype=float)
+        codes = groups.to_numpy(dtype=float)
+        demeaned = np.full(values.shape, np.nan)
+        for row in range(len(values)):
+            has_value = ~np.isnan(values[row])
+            if has_value.any():
+                _, group_of_stock = np.unique(codes[row, has_value], return_inverse=True)
+                group_means = np.bincount(group_of_stock, weights=values[row, has_value]) / np.bincount(group_of_stock)
+                demeaned[row, has_value] = values[row, has_value] - group_means[group_of_stock]
+        return pd.DataFrame(demeaned, index=x.index, columns=x.columns)
+    def morningstar(read):                       # a Morningstar value for each stock on each day, on the bars' clock; `read` takes it from a stock's fundamentals
+        wanted = set(research.symbols)
+        universe = qb.add_universe(lambda fundamentals: [fundamental.symbol for fundamental in fundamentals])
+        values_by_time = {}
+        for (_, time), fundamentals in qb.universe_history(universe, research.universe_times[0] - timedelta(days=7), research.data_end).items():
+            values_by_time[time] = {fundamental.symbol: read(fundamental) for fundamental in fundamentals if fundamental.symbol in wanted}
+        values = pd.DataFrame.from_dict(values_by_time, orient=""index"").sort_index().reindex(columns=research.symbols).astype(float).replace(0, np.nan)
+        # A row holds what was known at its time, so a session takes the first row at or after its close. Sessions before the first row take that row.
+        return values.reindex(closes.index, method=""bfill"")
+
+    sectors = morningstar(lambda fundamental: fundamental.asset_classification.morningstar_sector_code)
+    alpha = np.minimum(rank(decay_linear(delta(opens, 1), 14)), ts_rank(decay_linear(correlation(indneutralize(volumes, sectors), (opens * 0.634196) + (opens * (1 - 0.634196)), 17), 6), 13)) * -1
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",0.998,1.462,0.804,,,,-0.360 (technical_mfi_21d),2787,1,"Claude Code run 8, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed. Day counts cut as the list says: 1.46063 to 1, 14.8717 to 14, 17.4842 to 17, 6.92131 to 6, 13.4283 to 13."
+70,2026-10-14,Derek,technical_alpha101_090,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#90",daily bars; Fundamental: asset_classification.morningstar_industry_code (IndClass.subindustry),"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def ts_max(x, d):                            # also the paper's max(x, d)
+        return x.rolling(d).max()
+    def ts_rank(x, d):                           # today's rank among the past d days, as a fraction of d
+        below = sum(((x.shift(days_ago) < x).astype(float) for days_ago in range(1, d)), x * 0)
+        equal = sum(((x.shift(days_ago) == x).astype(float) for days_ago in range(1, d)), x * 0)
+        return ((below + equal / 2 + 1) / d).where(x.notna().rolling(d).sum() == d)
+    def indneutralize(x, groups):                # x minus its average over the day's members in the same group
+        values = x.where(members & groups.notna()).to_numpy(dtype=float)
+        codes = groups.to_numpy(dtype=float)
+        demeaned = np.full(values.shape, np.nan)
+        for row in range(len(values)):
+            has_value = ~np.isnan(values[row])
+            if has_value.any():
+                _, group_of_stock = np.unique(codes[row, has_value], return_inverse=True)
+                group_means = np.bincount(group_of_stock, weights=values[row, has_value]) / np.bincount(group_of_stock)
+                demeaned[row, has_value] = values[row, has_value] - group_means[group_of_stock]
+        return pd.DataFrame(demeaned, index=x.index, columns=x.columns)
+    def morningstar(read):                       # a Morningstar value for each stock on each day, on the bars' clock; `read` takes it from a stock's fundamentals
+        wanted = set(research.symbols)
+        universe = qb.add_universe(lambda fundamentals: [fundamental.symbol for fundamental in fundamentals])
+        values_by_time = {}
+        for (_, time), fundamentals in qb.universe_history(universe, research.universe_times[0] - timedelta(days=7), research.data_end).items():
+            values_by_time[time] = {fundamental.symbol: read(fundamental) for fundamental in fundamentals if fundamental.symbol in wanted}
+        values = pd.DataFrame.from_dict(values_by_time, orient=""index"").sort_index().reindex(columns=research.symbols).astype(float).replace(0, np.nan)
+        # A row holds what was known at its time, so a session takes the first row at or after its close. Sessions before the first row take that row.
+        return values.reindex(closes.index, method=""bfill"")
+
+    subindustries = morningstar(lambda fundamental: fundamental.asset_classification.morningstar_industry_code)
+    alpha = (rank(closes - ts_max(closes, 4)) ** ts_rank(correlation(indneutralize(adv(40), subindustries), lows, 5), 3)) * -1
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",3.228,2.061,-1.077,,,,-0.415 (technical_roc_1d),2787,2,"Claude Code run 8, from alpha101.md. Sessions: IC 2787, spread 2207, alpha 1507, copy check 2207 (the factor takes few distinct values, so the deciles sometimes tie). The IC and the copy check passed; the spread and the alpha did not. Day counts cut as the list says: 4.66719 to 4, 5.38375 to 5, 3.21856 to 3."
+71,2026-10-14,Derek,technical_alpha101_100,linked,"Kakushadze 2016, ""101 Formulaic Alphas"", Alpha#100",daily bars; Fundamental: asset_classification.morningstar_industry_code (IndClass.subindustry),"start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    highs = research.highs[research.symbols]
+    lows = research.lows[research.symbols]
+    closes = research.closes[research.symbols]
+    volumes = research.volumes[research.symbols]
+    # The day's S&P 500 members on the bars' clock. A bar is stamped at its session's close and the
+    # universe row for that session at the midnight after it. Sessions before the first universe
+    # row take that row's members.
+    members = research.is_constituent.astype(float).reindex(closes.index, method=""bfill"") == 1
+
+    def adv(d):                                  # adv{d}: the average share volume over d days
+        return volumes.rolling(d).mean()
+    def rank(x):                                 # rank across the day's members, as a fraction up to 1
+        return x.where(members).rank(axis=1, pct=True)
+    def scale(x, a=1):                           # rescaled across the day's members so the absolute values sum to a
+        x = x.where(members)
+        return x.div(x.abs().sum(axis=1), axis=0) * a
+    def correlation(x, y, d):
+        return x.rolling(d).corr(y)
+    def ts_argmax(x, d):                         # which of the past d days held the maximum: 1 is the oldest, d is today
+        best, position = x.shift(d - 1), x.shift(d - 1) * 0 + 1
+        for days_ago in range(d - 2, -1, -1):
+            is_higher = x.shift(days_ago) > best
+            best, position = best.where(~is_higher, x.shift(days_ago)), position.where(~is_higher, d - days_ago)
+        return position.where(x.notna().rolling(d).sum() == d)
+    def ts_argmin(x, d):                         # which of the past d days held the minimum: 1 is the oldest, d is today
+        return ts_argmax(-x, d)
+    def indneutralize(x, groups):                # x minus its average over the day's members in the same group
+        values = x.where(members & groups.notna()).to_numpy(dtype=float)
+        codes = groups.to_numpy(dtype=float)
+        demeaned = np.full(values.shape, np.nan)
+        for row in range(len(values)):
+            has_value = ~np.isnan(values[row])
+            if has_value.any():
+                _, group_of_stock = np.unique(codes[row, has_value], return_inverse=True)
+                group_means = np.bincount(group_of_stock, weights=values[row, has_value]) / np.bincount(group_of_stock)
+                demeaned[row, has_value] = values[row, has_value] - group_means[group_of_stock]
+        return pd.DataFrame(demeaned, index=x.index, columns=x.columns)
+    def morningstar(read):                       # a Morningstar value for each stock on each day, on the bars' clock; `read` takes it from a stock's fundamentals
+        wanted = set(research.symbols)
+        universe = qb.add_universe(lambda fundamentals: [fundamental.symbol for fundamental in fundamentals])
+        values_by_time = {}
+        for (_, time), fundamentals in qb.universe_history(universe, research.universe_times[0] - timedelta(days=7), research.data_end).items():
+            values_by_time[time] = {fundamental.symbol: read(fundamental) for fundamental in fundamentals if fundamental.symbol in wanted}
+        values = pd.DataFrame.from_dict(values_by_time, orient=""index"").sort_index().reindex(columns=research.symbols).astype(float).replace(0, np.nan)
+        # A row holds what was known at its time, so a session takes the first row at or after its close. Sessions before the first row take that row.
+        return values.reindex(closes.index, method=""bfill"")
+
+    subindustries = morningstar(lambda fundamental: fundamental.asset_classification.morningstar_industry_code)
+    alpha = 0 - (1 * (((1.5 * scale(indneutralize(indneutralize(rank((((closes - lows) - (highs - closes)) / (highs - lows)) * volumes), subindustries), subindustries))) - scale(indneutralize(correlation(closes, rank(adv(20)), 5) - rank(ts_argmin(closes, 30)), subindustries))) * (volumes / adv(20))))
+    return alpha.where(closes.notna()).replace([np.inf, -np.inf], np.nan)",2.474,1.454,0.396,,,,-0.277 (technical_roc_1d),2787,1,"Claude Code run 8, from alpha101.md. Sessions: IC 2787, spread 2787, alpha 1917, copy check 2787. Only the copy check passed. The cell warned ""invalid value encountered in subtract"" inside `indneutralize` (an infinite value reached the subtraction, which leaves that day's group without values; which input carried it was not inspected); the body is the formula as printed with the list's lines, so it was not run again."
+72,2026-10-16,Derek,fundamental_net_payout_yield,linked,"Boudoukh, Michaely, Richardson & Roberts 2007, ""On the Importance of Measuring Payout Yield"", Journal of Finance","Fundamental: (common dividends + repurchases of common stock - issuance of common stock) over twelve months / market_cap; cash_flow_statement.common_stock_dividend_paid (else cash_dividends_paid - preferred_stock_dividend_paid), common_stock_payments, common_stock_issuance, operating_cash_flow","start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    # Net payout yield (Boudoukh, Michaely, Richardson & Roberts 2007): common dividends plus repurchases of common
+    # stock minus issuance of common stock, over the trailing twelve months, divided by market cap.
+    def number(value):
+        # A missing value can arrive as 0, NaN or None.
+        return np.nan if value is None or value == 0 or np.isnan(value) else float(value)
+
+    def net_payout_yield(fundamental):
+        cash_flow = fundamental.financial_statements.cash_flow_statement
+        market_cap = number(fundamental.market_cap)
+        # No cash flow statement or no market cap: no value. With a statement, a flow it doesn't report is zero.
+        if np.isnan(market_cap) or np.isnan(number(cash_flow.operating_cash_flow.twelve_months)):
+            return np.nan
+        common_dividends = number(cash_flow.common_stock_dividend_paid.twelve_months)
+        if np.isnan(common_dividends):
+            # Some companies report only total cash dividends; their common part is the total less preferred dividends.
+            common_dividends = np.nan_to_num(number(cash_flow.cash_dividends_paid.twelve_months)) - np.nan_to_num(number(cash_flow.preferred_stock_dividend_paid.twelve_months))
+        repurchases = np.nan_to_num(number(cash_flow.common_stock_payments.twelve_months))
+        issuance = np.nan_to_num(number(cash_flow.common_stock_issuance.twelve_months))
+        # Morningstar records cash outflows as negative numbers and inflows as positive ones.
+        return (-common_dividends - repurchases - issuance) / market_cap
+
+    wanted = set(research.symbols)
+    universe = qb.add_universe(lambda fundamentals: [fundamental.symbol for fundamental in fundamentals])
+    yields_by_time = {}
+    for (_, time), fundamentals in qb.universe_history(universe, research.universe_times[0] - timedelta(days=7), research.data_end).items():
+        yields_by_time[time] = {fundamental.symbol: net_payout_yield(fundamental) for fundamental in fundamentals if fundamental.symbol in wanted}
+    return pd.DataFrame.from_dict(yields_by_time, orient=""index"").sort_index().astype(float)",0.533,1.403,3.225,,,,0.463 (fundamental_earning_yield),2789,2,"Claude Code run 9. Sessions: IC 2789, spread 2789, alpha 1918, copy check 2789. Alpha and the copy check passed; IC (0.533) and spread (1.403) did not. Signs were checked on 2026-10-13 data before the test (outflows negative, issuance positive). Where Morningstar has no common-dividend line (47 of 641 stocks that day, JPM among them), common dividends are total cash dividends less preferred dividends. Yield uses the current market cap."
+73,2026-10-16,Ringo,technical_mom_season_2y_5y,linked,"Heston & Sadka 2008, ""Seasonality in the Cross-Section of Stock Returns"", Journal of Financial Economics, OpenAP MomSeason","daily closes: average of the stock's return in the same calendar month 2, 3, 4 and 5 years earlier (month-end to month-end)","start=datetime(2015, 1, 1), end=datetime.now(), warm_up=timedelta(days=2 * 365)","def compute() -> pd.DataFrame | pd.Series:
+    closes = research.closes[research.symbols]
+    session_months = pd.Series(closes.index.to_period(""M""), index=closes.index)
+    month_ends = closes.groupby(session_months.to_numpy()).last()
+    monthly_returns = month_ends / month_ends.shift(1) - 1
+    seasonal = pd.concat([monthly_returns.shift(12 * years) for years in (2, 3, 4, 5)]).groupby(level=0).mean()
+    next_months = session_months.shift(-1)
+    next_months.iloc[-1] = session_months.iloc[-1]
+    factor = seasonal.reindex(next_months.to_numpy())
+    factor.index = closes.index
+    return factor",-0.554,-1.235,-0.915,,,,-0.160 (alternative_spectral_tick_flow_signal_execution_score),2788,1,"Manual run in project 37909044 (Test Factor Research PY), not the Factor Finder. Sessions: IC 2788, alpha 1917, copy check 2724. Only the copy check passed; the IC, spread and alpha are all negative, the opposite sign to Heston & Sadka. Each month's value uses only returns that ended at least 23 months earlier and is stamped at the last session of the month before; the values were checked by hand against AAPL before the test. The broken VIAC (Paramount) prices on 2024-09-18 put that stock at the 82nd percentile, outside both tenths. Diagnostic backtest 525e1c0ce587ea5f726a67d046fec73a (template direction, long the bottom tenth): net +20.39%, Sharpe -0.309."

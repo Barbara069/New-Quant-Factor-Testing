@@ -1,0 +1,11 @@
+{
+  "project_id": 40268485,
+  "name": "Barbara V3 - Reference Template and Initial ML Audit",
+  "source_url": "https://www.quantconnect.com/project/40268485/code",
+  "snapshot_date": "2026-12-04",
+  "archive_path": "quantconnect_archive/projects/40268485_barbara_v3_reference_template_and_initial_ml_audit",
+  "files": 10,
+  "runtime": "QuantConnect Cloud",
+  "notebook_outputs": "cleared",
+  "historical_version_warning": "Current code is not certified identical to all past backtests."
+}

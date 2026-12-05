@@ -1,0 +1,51 @@
+[
+  {
+    "strategy": "decision_tree",
+    "backtestId": "5916f3bce0b53cc47852c3ac8fe344c1",
+    "projectId": 39731655,
+    "status": "Submitted; completion not yet delivered",
+    "parameters": {
+      "strategy": "decision_tree",
+      "end_date": "2025-12-31",
+      "cash_buffer": 0.005
+    },
+    "url": "https://www.quantconnect.com/project/39731655/5916f3bce0b53cc47852c3ac8fe344c1"
+  },
+  {
+    "strategy": "xgboost",
+    "backtestId": "2a2d26477c56fe1bd4e61653cf647eea",
+    "projectId": 39731655,
+    "status": "Submitted; completion not yet delivered",
+    "parameters": {
+      "strategy": "xgboost",
+      "end_date": "2025-12-31",
+      "cash_buffer": 0.005
+    },
+    "url": "https://www.quantconnect.com/project/39731655/2a2d26477c56fe1bd4e61653cf647eea"
+  },
+  {
+    "strategy": "lightgbm",
+    "backtestId": "b5f79fbb47142d47d345f8ddbb2d955a",
+    "projectId": 39731655,
+    "status": "Submitted; completion not yet delivered",
+    "parameters": {
+      "strategy": "lightgbm",
+      "end_date": "2025-12-31",
+      "cash_buffer": 0.005
+    },
+    "url": "https://www.quantconnect.com/project/39731655/b5f79fbb47142d47d345f8ddbb2d955a"
+  },
+  {
+    "strategy": "spy",
+    "backtestId": "fb568eb885e028b58825af9da5fae12d",
+    "projectId": 39731655,
+    "status": "Submitted; completion not yet delivered",
+    "parameters": {
+      "strategy": "spy",
+      "end_date": "2025-12-31",
+      "cash_buffer": 0.005
+    },
+    "url": "https://www.quantconnect.com/project/39731655/fb568eb885e028b58825af9da5fae12d",
+    "superseded_backtestId": "706c2f82ce8becbb66944a03bdbb44bf"
+  }
+]

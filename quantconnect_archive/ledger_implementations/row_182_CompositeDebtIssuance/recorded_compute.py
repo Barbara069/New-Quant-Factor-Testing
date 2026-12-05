@@ -1,0 +1,154 @@
+# Archived reference snippet; not a standalone algorithm.
+def compute():
+    # Lyandres, Sun & Zhang (2008), OpenSourceAP CompositeDebtIssuance.py.
+    # Annual preprocessing uses a 6-month fiscal-period embargo and 12-month carry.
+    # Source-negative orientation is fixed before testing; monthly availability lag60.
+    start = pd.Timestamp(research.start)
+    end = pd.Timestamp(research.end)
+    if start.tzinfo is not None:
+        start = start.tz_convert("America/New_York").tz_localize(None)
+    if end.tzinfo is not None:
+        end = end.tz_convert("America/New_York").tz_localize(None)
+    constituents = qb.universe_history(
+        qb.add_universe(qb.universe.etf(research.spy)),
+        start.to_pydatetime(), end.to_pydatetime(), flatten=True,
+    )
+    if constituents.empty:
+        raise ValueError("No historical SPY constituent history")
+    membership = constituents["weight"].unstack("symbol").notna()
+    membership.index = pd.DatetimeIndex(membership.index)
+    if membership.index.tz is not None:
+        membership.index = membership.index.tz_convert("America/New_York").tz_localize(None)
+    # Each row describes the preceding session but is known only at its supplied stamp.
+    # V3: keep original next-midnight membership availability stamps.
+    membership = membership[~membership.index.duplicated(keep="last")].sort_index()
+    symbols = list(membership.columns)
+    wanted = set(symbols)
+    column = {symbol: i for i, symbol in enumerate(symbols)}
+    # 79 calendar months cover source 6-month embargo, annual carry, and lag60.
+    history_start = max(pd.Timestamp("1998-01-01"), (membership.index[0].to_period("M") - 79).start_time)
+    spy_bars = qb.history(research.spy, history_start.to_pydatetime(), end.to_pydatetime(), Resolution.DAILY, fill_forward=False)
+    if spy_bars.empty:
+        raise ValueError("No SPY calendar history")
+    bar_times = pd.DatetimeIndex(spy_bars.index.get_level_values("time"))
+    if bar_times.tz is not None:
+        bar_times = bar_times.tz_convert("America/New_York").tz_localize(None)
+    # Same session-label convention as the unmodified template, without reading helpers.
+    sessions = (bar_times - pd.Timedelta(nanoseconds=1)).normalize()
+    month_sessions = pd.Series(sessions, index=sessions).groupby(sessions.to_period("M")).max()
+    month_sessions = month_sessions[[((period + 1).start_time <= end) for period in month_sessions.index]]
+    universe = qb.add_universe(lambda fundamentals: [f.symbol for f in fundamentals if f.symbol in wanted])
+    annual_records = {symbol: {} for symbol in symbols}
+    monthly_debt = {}
+    monthly_scores = {}
+    monthly_known_at = {}
+    observed = 0
+    rejected_metadata = 0
+    summary_checks = []
+    for period, last_session in month_sessions.items():
+        cutoff = (period + 1).start_time
+        last_stamp = None
+        # One session's filtered fundamentals per month; don't materialize daily histories.
+        snapshots = qb.universe_history(
+            universe, pd.Timestamp(last_session).to_pydatetime(),
+            min(pd.Timestamp(last_session) + timedelta(days=2), end).to_pydatetime(),
+        )
+        for (_, stamp), fundamentals in snapshots.items():
+            known = pd.Timestamp(stamp)
+            if known.tzinfo is not None:
+                known = known.tz_convert("America/New_York").tz_localize(None)
+            if known > cutoff:
+                continue
+            snapshot_known = known
+            for f in fundamentals:
+                if f.symbol not in wanted or not f.has_fundamental_data:
+                    continue
+                # V3 clock audit: measure this completed month's final session,
+                # and never stamp a value before the underlying record's EndTime.
+                known = snapshot_known
+                fundamental_time = pd.Timestamp(f.time)
+                fundamental_known = pd.Timestamp(f.end_time)
+                if fundamental_time.tzinfo is not None:
+                    fundamental_time = fundamental_time.tz_convert("America/New_York").tz_localize(None)
+                if fundamental_known.tzinfo is not None:
+                    fundamental_known = fundamental_known.tz_convert("America/New_York").tz_localize(None)
+                if fundamental_time.normalize() != pd.Timestamp(last_session).normalize():
+                    continue
+                known = max(known, fundamental_known)
+                if known > cutoff:
+                    continue
+                last_stamp = known if last_stamp is None else max(last_stamp, known)
+                fs = f.financial_statements
+                bs = fs.balance_sheet
+                if not (bs.long_term_debt.has_period_value("12M") and bs.current_debt.has_period_value("12M")):
+                    continue
+                annual_end = pd.Timestamp(bs.period_ending_date.twelve_months)
+                annual_file = pd.Timestamp(bs.bs_file_date.twelve_months)
+                statement_end = pd.Timestamp(fs.period_ending_date.twelve_months)
+                statement_file = pd.Timestamp(fs.file_date.twelve_months)
+                annual_type = str(fs.period_type.twelve_months).lower()
+                annual_form = str(fs.form_type.twelve_months).upper().replace("-", "")
+                valid_dates = (
+                    annual_end.year > 1900 and annual_file.year > 1900
+                    and statement_end.year > 1900 and statement_file.year > 1900
+                    and annual_end == statement_end and annual_end <= annual_file <= known
+                    and statement_end <= statement_file <= known
+                )
+                if not valid_dates or annual_type != "annual" or annual_form not in ("10K", "20F", "40F"):
+                    rejected_metadata += 1
+                    continue
+                long_debt = float(bs.long_term_debt.twelve_months)
+                current_debt = float(bs.current_debt.twelve_months)
+                debt = long_debt + current_debt
+                if not np.isfinite(long_debt) or not np.isfinite(current_debt) or not np.isfinite(debt) or debt <= 0:
+                    continue
+                # Cache only values already seen at this historical snapshot; never fetch later data.
+                annual_records[f.symbol][annual_end] = (debt, annual_file, known)
+                observed += 1
+        if last_stamp is None:
+            continue
+        debt_row = np.full(len(symbols), np.nan)
+        for symbol in symbols:
+            eligible = [
+                report_end for report_end in annual_records[symbol]
+                if 6 <= period.ordinal - report_end.to_period("M").ordinal <= 17
+            ]
+            if not eligible:
+                continue
+            report_end = max(eligible)
+            debt_row[column[symbol]] = annual_records[symbol][report_end][0]
+        monthly_debt[period] = debt_row
+        monthly_known_at[period] = last_stamp
+        prior = monthly_debt.get(period - 60)
+        score = np.full(len(symbols), np.nan)
+        if prior is not None:
+            valid = np.isfinite(debt_row) & np.isfinite(prior) & (prior > 0)
+            score[valid] = -np.log(debt_row[valid] / prior[valid])
+            if valid.any() and len(summary_checks) < 3:
+                summary_checks.append({
+                    "month": str(period), "known_at": str(last_stamp),
+                    "prior_month": str(period - 60),
+                    "prior_known_at": str(monthly_known_at[period - 60]),
+                    "valid_targets": int(valid.sum()),
+                    "prior_stamp_precedes_current": monthly_known_at[period - 60] < last_stamp,
+                })
+        monthly_scores[last_stamp] = score
+    if not monthly_scores:
+        raise ValueError("No complete monthly accounting snapshots")
+    monthly = pd.DataFrame.from_dict(monthly_scores, orient="index", columns=symbols).sort_index()
+    # Reindex whole rows so an explicitly missing fresh score is not silently carried per stock.
+    values = monthly.reindex(membership.index, method="ffill")
+    values = values.where(membership.reindex(index=values.index, columns=values.columns).fillna(False))
+    if not values.notna().any().any():
+        raise ValueError("No valid CompositeDebtIssuance scores after annual metadata/lag/PIT membership checks")
+    valid_dates = values.index[values.notna().any(axis=1)]
+    print({
+        "definition": "negative log total debt / debt60, 6-month fiscal embargo, monthly calendar lag60",
+        "monthly_snapshots": len(monthly_debt), "valid_annual_observations": observed,
+        "rejected_annual_metadata": rejected_metadata, "targets": len(symbols),
+        "first_valid": str(valid_dates[0]), "last_valid": str(valid_dates[-1]),
+        "valid_factor_cells": int(values.notna().sum().sum()),
+        "alignment_checks": summary_checks,
+        "limitation": "PIT S&P500 adaptation; Morningstar as-reported annual fields; no costs/backtest",
+    })
+    return values

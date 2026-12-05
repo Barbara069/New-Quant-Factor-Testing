@@ -1,0 +1,25 @@
+{
+  "inventory": 151,
+  "historical_test_or_adaptation": 137,
+  "not_yet_tested": 14,
+  "missing": [
+    "EarningsStreak",
+    "AnnouncementReturn",
+    "MS",
+    "retConglomerate",
+    "Mom6mJunk",
+    "GrAdExp",
+    "BetaLiquidityPS",
+    "ProbInformedTrading",
+    "OrderBacklog",
+    "BrandInvest",
+    "OrderBacklogChg",
+    "AdExp",
+    "FR",
+    "PredictedFE"
+  ],
+  "ml_stock_adaptations": 41,
+  "ff_controls": 6,
+  "snapshot_date": "2026-12-04",
+  "warning": "Recorded tests are not passes or exact replication certifications."
+}

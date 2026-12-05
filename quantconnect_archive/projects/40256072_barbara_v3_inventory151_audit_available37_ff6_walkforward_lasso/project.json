@@ -1,0 +1,11 @@
+{
+  "project_id": 40256072,
+  "name": "Barbara V3 - Inventory151 Audit - Available37 FF6 WalkForward LASSO",
+  "source_url": "https://www.quantconnect.com/project/40256072/code",
+  "snapshot_date": "2026-12-04",
+  "archive_path": "quantconnect_archive/projects/40256072_barbara_v3_inventory151_audit_available37_ff6_walkforward_lasso",
+  "files": 7,
+  "runtime": "QuantConnect Cloud",
+  "notebook_outputs": "cleared",
+  "historical_version_warning": "Current code is not certified identical to all past backtests."
+}

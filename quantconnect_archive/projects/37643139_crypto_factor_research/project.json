@@ -1,0 +1,11 @@
+{
+  "project_id": 37643139,
+  "name": "Crypto Factor Research",
+  "source_url": "https://www.quantconnect.com/project/37643139/code",
+  "snapshot_date": "2026-12-04",
+  "archive_path": "quantconnect_archive/projects/37643139_crypto_factor_research",
+  "files": 7,
+  "runtime": "QuantConnect Cloud",
+  "notebook_outputs": "cleared",
+  "historical_version_warning": "Current code is not certified identical to all past backtests."
+}

@@ -1,0 +1,8 @@
+{
+  "sheet_row": 194,
+  "name": "BetaFP",
+  "date": "2026-11-19",
+  "source": "https://raw.githubusercontent.com/OpenSourceAP/CrossSection/master/Signals/pyCode/Predictors/ZZ2_BetaFP.py ; Frazzini and Pedersen(2014), currentPythonversion; Excelrow23",
+  "source_sheet": "https://docs.google.com/spreadsheets/d/14d5DtGH_zGNoRmdJDzRYuLM-0WTnOoAJ91GGHK0H4kU/edit#gid=0",
+  "standalone": false
+}

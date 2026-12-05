@@ -1,0 +1,11 @@
+{
+  "project_id": 38981678,
+  "name": "V3 - Clone of Factor Research Template",
+  "source_url": "https://www.quantconnect.com/project/38981678/code",
+  "snapshot_date": "2026-12-04",
+  "archive_path": "quantconnect_archive/projects/38981678_v3_clone_of_factor_research_template",
+  "files": 7,
+  "runtime": "QuantConnect Cloud",
+  "notebook_outputs": "cleared",
+  "historical_version_warning": "Current code is not certified identical to all past backtests."
+}

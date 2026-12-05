@@ -1,0 +1,11 @@
+{
+  "project_id": 40256430,
+  "name": "Barbara V3 - Inventory37 FF6 LASSO - Entry Exit Risk",
+  "source_url": "https://www.quantconnect.com/project/40256430/code",
+  "snapshot_date": "2026-12-04",
+  "archive_path": "quantconnect_archive/projects/40256430_barbara_v3_inventory37_ff6_lasso_entry_exit_risk",
+  "files": 2,
+  "runtime": "QuantConnect Cloud",
+  "notebook_outputs": "cleared",
+  "historical_version_warning": "Current code is not certified identical to all past backtests."
+}

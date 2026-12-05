@@ -1,0 +1,11 @@
+{
+  "project_id": 38585145,
+  "name": "Factor Research Template v3",
+  "source_url": "https://www.quantconnect.com/project/38585145/code",
+  "snapshot_date": "2026-12-04",
+  "archive_path": "quantconnect_archive/projects/38585145_factor_research_template_v3",
+  "files": 3,
+  "runtime": "QuantConnect Cloud",
+  "notebook_outputs": "cleared",
+  "historical_version_warning": "Current code is not certified identical to all past backtests."
+}

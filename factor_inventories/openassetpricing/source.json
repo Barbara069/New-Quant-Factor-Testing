@@ -1,0 +1,8 @@
+{
+  "website": "https://openassetpricing.com/SignalDoc-Browser.html",
+  "source": "https://github.com/OpenSourceAP/CrossSection/blob/master/SignalDoc.csv",
+  "blob_sha": "f81cd7ae04eeb3c14eaf0cffd5b621f81ba5a73c",
+  "retrieved_on": "2026-12-04",
+  "categories": "Predictor, Placebo and Drop are distinct. Prior audit counts only 212 Predictors.",
+  "license": "See LICENSE.upstream"
+}

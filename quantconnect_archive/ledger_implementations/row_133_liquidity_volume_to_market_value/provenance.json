@@ -1,0 +1,8 @@
+{
+  "sheet_row": 133,
+  "name": "liquidity_volume_to_market_value",
+  "date": "2026-11-10",
+  "source": "Haugen & Baker 1996, OpenAP #72 VolMkt",
+  "source_sheet": "https://docs.google.com/spreadsheets/d/14d5DtGH_zGNoRmdJDzRYuLM-0WTnOoAJ91GGHK0H4kU/edit#gid=0",
+  "standalone": false
+}

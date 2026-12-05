@@ -1,0 +1,123 @@
+[
+  {
+    "project_id": 40268808,
+    "name": "Barbara V3 - Corrected ML Grid - All Available Factors and Trading",
+    "source_url": "https://www.quantconnect.com/project/40268808/code",
+    "snapshot_date": "2026-12-04",
+    "archive_path": "quantconnect_archive/projects/40268808_barbara_v3_corrected_ml_grid_all_available_factors_and_trading",
+    "files": 12,
+    "runtime": "QuantConnect Cloud",
+    "notebook_outputs": "cleared",
+    "historical_version_warning": "Current code is not certified identical to all past backtests."
+  },
+  {
+    "project_id": 40272767,
+    "name": "Barbara V3 - OpenAP Untested Factor Audit - Price Batch 1",
+    "source_url": "https://www.quantconnect.com/project/40272767/code",
+    "snapshot_date": "2026-12-04",
+    "archive_path": "quantconnect_archive/projects/40272767_barbara_v3_openap_untested_factor_audit_price_batch_1",
+    "files": 7,
+    "runtime": "QuantConnect Cloud",
+    "notebook_outputs": "cleared",
+    "historical_version_warning": "Current code is not certified identical to all past backtests."
+  },
+  {
+    "project_id": 40268485,
+    "name": "Barbara V3 - Reference Template and Initial ML Audit",
+    "source_url": "https://www.quantconnect.com/project/40268485/code",
+    "snapshot_date": "2026-12-04",
+    "archive_path": "quantconnect_archive/projects/40268485_barbara_v3_reference_template_and_initial_ml_audit",
+    "files": 10,
+    "runtime": "QuantConnect Cloud",
+    "notebook_outputs": "cleared",
+    "historical_version_warning": "Current code is not certified identical to all past backtests."
+  },
+  {
+    "project_id": 40256072,
+    "name": "Barbara V3 - Inventory151 Audit - Available37 FF6 WalkForward LASSO",
+    "source_url": "https://www.quantconnect.com/project/40256072/code",
+    "snapshot_date": "2026-12-04",
+    "archive_path": "quantconnect_archive/projects/40256072_barbara_v3_inventory151_audit_available37_ff6_walkforward_lasso",
+    "files": 7,
+    "runtime": "QuantConnect Cloud",
+    "notebook_outputs": "cleared",
+    "historical_version_warning": "Current code is not certified identical to all past backtests."
+  },
+  {
+    "project_id": 40256430,
+    "name": "Barbara V3 - Inventory37 FF6 LASSO - Entry Exit Risk",
+    "source_url": "https://www.quantconnect.com/project/40256430/code",
+    "snapshot_date": "2026-12-04",
+    "archive_path": "quantconnect_archive/projects/40256430_barbara_v3_inventory37_ff6_lasso_entry_exit_risk",
+    "files": 2,
+    "runtime": "QuantConnect Cloud",
+    "notebook_outputs": "cleared",
+    "historical_version_warning": "Current code is not certified identical to all past backtests."
+  },
+  {
+    "project_id": 40255932,
+    "name": "All Factor LASSO Strategy",
+    "source_url": "https://www.quantconnect.com/project/40255932/code",
+    "snapshot_date": "2026-12-04",
+    "archive_path": "quantconnect_archive/projects/40255932_all_factor_lasso_strategy",
+    "files": 2,
+    "runtime": "QuantConnect Cloud",
+    "notebook_outputs": "cleared",
+    "historical_version_warning": "Current code is not certified identical to all past backtests."
+  },
+  {
+    "project_id": 38981678,
+    "name": "V3 - Clone of Factor Research Template",
+    "source_url": "https://www.quantconnect.com/project/38981678/code",
+    "snapshot_date": "2026-12-04",
+    "archive_path": "quantconnect_archive/projects/38981678_v3_clone_of_factor_research_template",
+    "files": 7,
+    "runtime": "QuantConnect Cloud",
+    "notebook_outputs": "cleared",
+    "historical_version_warning": "Current code is not certified identical to all past backtests."
+  },
+  {
+    "project_id": 39741543,
+    "name": "Barbara Optimization V3 Clone",
+    "source_url": "https://www.quantconnect.com/project/39741543/code",
+    "snapshot_date": "2026-12-04",
+    "archive_path": "quantconnect_archive/projects/39741543_barbara_optimization_v3_clone",
+    "files": 3,
+    "runtime": "QuantConnect Cloud",
+    "notebook_outputs": "cleared",
+    "historical_version_warning": "Current code is not certified identical to all past backtests."
+  },
+  {
+    "project_id": 39731655,
+    "name": "Barbara Optimization Top3 - Frozen 2024",
+    "source_url": "https://www.quantconnect.com/project/39731655/code",
+    "snapshot_date": "2026-12-04",
+    "archive_path": "quantconnect_archive/projects/39731655_barbara_optimization_top3_frozen_2024",
+    "files": 2,
+    "runtime": "QuantConnect Cloud",
+    "notebook_outputs": "cleared",
+    "historical_version_warning": "Current code is not certified identical to all past backtests."
+  },
+  {
+    "project_id": 38585145,
+    "name": "Factor Research Template v3",
+    "source_url": "https://www.quantconnect.com/project/38585145/code",
+    "snapshot_date": "2026-12-04",
+    "archive_path": "quantconnect_archive/projects/38585145_factor_research_template_v3",
+    "files": 3,
+    "runtime": "QuantConnect Cloud",
+    "notebook_outputs": "cleared",
+    "historical_version_warning": "Current code is not certified identical to all past backtests."
+  },
+  {
+    "project_id": 37643139,
+    "name": "Crypto Factor Research",
+    "source_url": "https://www.quantconnect.com/project/37643139/code",
+    "snapshot_date": "2026-12-04",
+    "archive_path": "quantconnect_archive/projects/37643139_crypto_factor_research",
+    "files": 7,
+    "runtime": "QuantConnect Cloud",
+    "notebook_outputs": "cleared",
+    "historical_version_warning": "Current code is not certified identical to all past backtests."
+  }
+]

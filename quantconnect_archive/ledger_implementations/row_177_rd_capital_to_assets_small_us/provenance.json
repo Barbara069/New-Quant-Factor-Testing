@@ -1,0 +1,8 @@
+{
+  "sheet_row": 177,
+  "name": "rd_capital_to_assets_small_us",
+  "date": "2026-11-16",
+  "source": "Li (2011), Table 7, Quantconnect factor catalog entry 112 RDcap, OpenAP RDcap.py and SignalDoc.csv",
+  "source_sheet": "https://docs.google.com/spreadsheets/d/14d5DtGH_zGNoRmdJDzRYuLM-0WTnOoAJ91GGHK0H4kU/edit#gid=0",
+  "standalone": false
+}

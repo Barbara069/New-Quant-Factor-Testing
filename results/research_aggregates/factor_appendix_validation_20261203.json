@@ -1,0 +1,26 @@
+{
+  "ledger_records": 204,
+  "distinct_implementations": 175,
+  "completed_with_any_full_stat": 203,
+  "groups": {
+    "Stock factors and stock-selection implementations": 149,
+    "ETF, calendar and cross-asset strategies": 21,
+    "Composite and ML strategies": 5
+  },
+  "stock_features": 41,
+  "controls": 6,
+  "tiers": {
+    "A": 9,
+    "B": 87,
+    "C": 27,
+    "D": 51,
+    "U": 1
+  },
+  "top_stock": [
+    "price_momentum_off_season_6y_10y",
+    "fundamental_organizational_capital",
+    "fundamental_composite_equity_issuance_5y",
+    "fundamental_rd_to_market_value",
+    "fundamental_share_issuance_5y"
+  ]
+}

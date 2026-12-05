@@ -1,0 +1,8 @@
+{
+  "sheet_row": 132,
+  "name": "price_momentum_seasonality",
+  "date": "2026-11-10",
+  "source": "Heston & Sadka 2008, OpenAP #44 MomSeason",
+  "source_sheet": "https://docs.google.com/spreadsheets/d/14d5DtGH_zGNoRmdJDzRYuLM-0WTnOoAJ91GGHK0H4kU/edit#gid=0",
+  "standalone": false
+}

@@ -1,0 +1,11 @@
+{
+  "project_id": 39741543,
+  "name": "Barbara Optimization V3 Clone",
+  "source_url": "https://www.quantconnect.com/project/39741543/code",
+  "snapshot_date": "2026-12-04",
+  "archive_path": "quantconnect_archive/projects/39741543_barbara_optimization_v3_clone",
+  "files": 3,
+  "runtime": "QuantConnect Cloud",
+  "notebook_outputs": "cleared",
+  "historical_version_warning": "Current code is not certified identical to all past backtests."
+}

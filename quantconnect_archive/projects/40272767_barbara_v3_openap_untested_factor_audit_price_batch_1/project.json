@@ -1,0 +1,11 @@
+{
+  "project_id": 40272767,
+  "name": "Barbara V3 - OpenAP Untested Factor Audit - Price Batch 1",
+  "source_url": "https://www.quantconnect.com/project/40272767/code",
+  "snapshot_date": "2026-12-04",
+  "archive_path": "quantconnect_archive/projects/40272767_barbara_v3_openap_untested_factor_audit_price_batch_1",
+  "files": 7,
+  "runtime": "QuantConnect Cloud",
+  "notebook_outputs": "cleared",
+  "historical_version_warning": "Current code is not certified identical to all past backtests."
+}

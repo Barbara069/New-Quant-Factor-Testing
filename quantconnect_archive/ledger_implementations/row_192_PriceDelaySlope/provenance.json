@@ -1,0 +1,8 @@
+{
+  "sheet_row": 192,
+  "name": "PriceDelaySlope",
+  "date": "2026-11-19",
+  "source": "Hou and Moskowitz (2005), Tables2A/2B; currentPython source https://raw.githubusercontent.com/OpenSourceAP/CrossSection/master/Signals/pyCode/Predictors/ZZ2_PriceDelaySlope_PriceDelayRsq_PriceDelayTstat.py ; originalExcelopenap-row-0019",
+  "source_sheet": "https://docs.google.com/spreadsheets/d/14d5DtGH_zGNoRmdJDzRYuLM-0WTnOoAJ91GGHK0H4kU/edit#gid=0",
+  "standalone": false
+}

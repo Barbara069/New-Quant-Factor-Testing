@@ -1,0 +1,15 @@
+acronym,description,status,historical_sheet_rows,exact_replication_certified,next_requirement
+EarningsStreak,Earnings surprise streak,NEEDS_INPUTS_OR_IMPLEMENTATION,,False,IBES actual/consensus surprise streak; not an earnings-increase streak.
+AnnouncementReturn,Earnings announcement return,NEEDS_INPUTS_OR_IMPLEMENTATION,,False,Quarterly earnings-announcement timestamps and event returns.
+MS,Mohanram G-score,NEEDS_INPUTS_OR_IMPLEMENTATION,,False,Full Mohanram G-score inputs including investment/advertising and volatility.
+retConglomerate,Conglomerate return,NEEDS_INPUTS_OR_IMPLEMENTATION,,False,Historical business-segment data and stand-alone industry mapping.
+Mom6mJunk,Junk Stock Momentum,NEEDS_INPUTS_OR_IMPLEMENTATION,,False,Historical credit-rating series.
+GrAdExp,Growth in advertising expenses,NEEDS_INPUTS_OR_IMPLEMENTATION,,False,Verified advertising expenses and source exclusions.
+BetaLiquidityPS,Pastor-Stambaugh liquidity beta,NEEDS_INPUTS_OR_IMPLEMENTATION,,False,Liquidity innovations plus required monthly regression controls and causal timing.
+ProbInformedTrading,Probability of Informed Trading,NEEDS_INPUTS_OR_IMPLEMENTATION,,False,Published PIN estimates and historical identifier links.
+OrderBacklog,Order backlog,NEEDS_INPUTS_OR_IMPLEMENTATION,,False,Historical order backlog and assets.
+BrandInvest,Brand capital investment,NEEDS_INPUTS_OR_IMPLEMENTATION,,False,Advertising history and perpetual-inventory brand capital.
+OrderBacklogChg,Change in order backlog,NEEDS_INPUTS_OR_IMPLEMENTATION,,False,Backlog/assets levels and one-year change.
+AdExp,Advertising Expense,NEEDS_INPUTS_OR_IMPLEMENTATION,,False,Historical advertising expense and market equity.
+FR,Pension Funding Status,NEEDS_INPUTS_OR_IMPLEMENTATION,,False,Pension plan assets and PBO; pension expense is not a proxy.
+PredictedFE,Predicted Analyst forecast error,NEEDS_INPUTS_OR_IMPLEMENTATION,,False,Historical analyst errors and long-term-growth estimates.

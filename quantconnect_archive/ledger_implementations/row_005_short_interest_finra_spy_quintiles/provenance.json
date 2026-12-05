@@ -1,0 +1,8 @@
+{
+  "sheet_row": 5,
+  "name": "short_interest_finra_spy_quintiles",
+  "date": "2026-10-22",
+  "source": "Quantconnect factor catalog entry 151 ShortInterest; Dechow, Hutton, Meulbroek and Sloan (2001), Short-sellers, fundamental analysis, and stock returns; OpenSourceAP ShortInterest.py and SignalDoc.csv",
+  "source_sheet": "https://docs.google.com/spreadsheets/d/14d5DtGH_zGNoRmdJDzRYuLM-0WTnOoAJ91GGHK0H4kU/edit#gid=0",
+  "standalone": false
+}

@@ -1,0 +1,11 @@
+{
+  "project_id": 40255932,
+  "name": "All Factor LASSO Strategy",
+  "source_url": "https://www.quantconnect.com/project/40255932/code",
+  "snapshot_date": "2026-12-04",
+  "archive_path": "quantconnect_archive/projects/40255932_all_factor_lasso_strategy",
+  "files": 2,
+  "runtime": "QuantConnect Cloud",
+  "notebook_outputs": "cleared",
+  "historical_version_warning": "Current code is not certified identical to all past backtests."
+}

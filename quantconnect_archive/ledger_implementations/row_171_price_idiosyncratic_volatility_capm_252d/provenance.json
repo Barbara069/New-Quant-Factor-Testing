@@ -1,0 +1,8 @@
+{
+  "sheet_row": 171,
+  "name": "price_idiosyncratic_volatility_capm_252d",
+  "date": "2026-11-12",
+  "source": "Ali, Hwang & Trombley 2003, OpenAP #110 IdioVolAHT",
+  "source_sheet": "https://docs.google.com/spreadsheets/d/14d5DtGH_zGNoRmdJDzRYuLM-0WTnOoAJ91GGHK0H4kU/edit#gid=0",
+  "standalone": false
+}

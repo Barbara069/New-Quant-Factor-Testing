@@ -1,0 +1,11 @@
+{
+  "project_id": 40268808,
+  "name": "Barbara V3 - Corrected ML Grid - All Available Factors and Trading",
+  "source_url": "https://www.quantconnect.com/project/40268808/code",
+  "snapshot_date": "2026-12-04",
+  "archive_path": "quantconnect_archive/projects/40268808_barbara_v3_corrected_ml_grid_all_available_factors_and_trading",
+  "files": 12,
+  "runtime": "QuantConnect Cloud",
+  "notebook_outputs": "cleared",
+  "historical_version_warning": "Current code is not certified identical to all past backtests."
+}

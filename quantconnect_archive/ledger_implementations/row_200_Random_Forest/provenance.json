@@ -1,0 +1,8 @@
+{
+  "sheet_row": 200,
+  "name": "Random Forest | earnings yield, FCF yield, 12-month ROIC, 12-month revenue growth, debt/assets | predicts next-month excess return; monthly walk-forward, long-only prediction ranks",
+  "date": "2026-11-24",
+  "source": "https://www.quantconnect.com/project/38981678/code",
+  "source_sheet": "https://docs.google.com/spreadsheets/d/14d5DtGH_zGNoRmdJDzRYuLM-0WTnOoAJ91GGHK0H4kU/edit#gid=0",
+  "standalone": false
+}

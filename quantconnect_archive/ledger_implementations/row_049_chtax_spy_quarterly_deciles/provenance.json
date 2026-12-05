@@ -1,0 +1,8 @@
+{
+  "sheet_row": 49,
+  "name": "chtax_spy_quarterly_deciles",
+  "date": "2026-10-26",
+  "source": "Quantconnect catalog-151.md entry3 ChTax; Thomas and Zhang (2011) Table2 column1; OpenSourceAP ChTax.py, CompustatAnnual.py, CompustatQuarterly.py, SignalDoc.csv and 01_PortfolioFunction.R",
+  "source_sheet": "https://docs.google.com/spreadsheets/d/14d5DtGH_zGNoRmdJDzRYuLM-0WTnOoAJ91GGHK0H4kU/edit#gid=0",
+  "standalone": false
+}
