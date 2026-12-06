@@ -1,0 +1,128 @@
+[
+  {
+    "project_id": 39741543,
+    "backtest_id": "c291153495e9a1ce641e6ec70bc68d08",
+    "kind": "equity",
+    "path": "screenshots/39741543_c291153495e9a1ce641e6ec70bc68d08_equity.jpg",
+    "full_panel_verified": true,
+    "clip": {
+      "x": 131,
+      "y": 114,
+      "width": 898,
+      "height": 596
+    },
+    "captured_at": "2026-12-05T21:56:42.020Z"
+  },
+  {
+    "project_id": 39741543,
+    "backtest_id": "c291153495e9a1ce641e6ec70bc68d08",
+    "kind": "drawdown",
+    "path": "screenshots/39741543_c291153495e9a1ce641e6ec70bc68d08_drawdown.jpg",
+    "full_panel_verified": true,
+    "clip": {
+      "x": 131,
+      "y": 215,
+      "width": 395,
+      "height": 395
+    },
+    "captured_at": "2026-12-05T21:56:43.947Z"
+  },
+  {
+    "project_id": 39741543,
+    "backtest_id": "c291153495e9a1ce641e6ec70bc68d08",
+    "kind": "statistics",
+    "path": "screenshots/39741543_c291153495e9a1ce641e6ec70bc68d08_statistics.jpg",
+    "full_panel_verified": true,
+    "clip": {
+      "x": 142,
+      "y": 124,
+      "width": 1518,
+      "height": 574
+    },
+    "captured_at": "2026-12-05T21:56:45.628Z"
+  },
+  {
+    "project_id": 39741543,
+    "backtest_id": "ba7b5bed19f6494cf1f3dac6b2f7e2dd",
+    "kind": "equity",
+    "path": "screenshots/39741543_ba7b5bed19f6494cf1f3dac6b2f7e2dd_equity.jpg",
+    "full_panel_verified": true,
+    "clip": {
+      "x": 131,
+      "y": 79,
+      "width": 1003,
+      "height": 666
+    },
+    "captured_at": "2026-12-05T22:01:06.952Z"
+  },
+  {
+    "project_id": 39741543,
+    "backtest_id": "ba7b5bed19f6494cf1f3dac6b2f7e2dd",
+    "kind": "drawdown",
+    "path": "screenshots/39741543_ba7b5bed19f6494cf1f3dac6b2f7e2dd_drawdown.jpg",
+    "full_panel_verified": true,
+    "clip": {
+      "x": 131,
+      "y": 190,
+      "width": 442,
+      "height": 442
+    },
+    "captured_at": "2026-12-05T22:01:08.904Z"
+  },
+  {
+    "project_id": 39741543,
+    "backtest_id": "ba7b5bed19f6494cf1f3dac6b2f7e2dd",
+    "kind": "statistics",
+    "path": "screenshots/39741543_ba7b5bed19f6494cf1f3dac6b2f7e2dd_statistics.jpg",
+    "full_panel_verified": true,
+    "clip": {
+      "x": 142,
+      "y": 125,
+      "width": 1518,
+      "height": 574
+    },
+    "captured_at": "2026-12-05T22:01:10.769Z"
+  },
+  {
+    "project_id": 39741543,
+    "backtest_id": "c6918e06f1d74d6ada75d594fb8c6eba",
+    "kind": "equity",
+    "path": "screenshots/39741543_c6918e06f1d74d6ada75d594fb8c6eba_equity.jpg",
+    "full_panel_verified": true,
+    "clip": {
+      "x": 131,
+      "y": 79,
+      "width": 1003,
+      "height": 666
+    },
+    "captured_at": "2026-12-05T22:01:30.987Z"
+  },
+  {
+    "project_id": 39741543,
+    "backtest_id": "c6918e06f1d74d6ada75d594fb8c6eba",
+    "kind": "drawdown",
+    "path": "screenshots/39741543_c6918e06f1d74d6ada75d594fb8c6eba_drawdown.jpg",
+    "full_panel_verified": true,
+    "clip": {
+      "x": 131,
+      "y": 190,
+      "width": 442,
+      "height": 442
+    },
+    "captured_at": "2026-12-05T22:01:33.148Z"
+  },
+  {
+    "project_id": 39741543,
+    "backtest_id": "c6918e06f1d74d6ada75d594fb8c6eba",
+    "kind": "statistics",
+    "path": "screenshots/39741543_c6918e06f1d74d6ada75d594fb8c6eba_statistics.jpg",
+    "full_panel_verified": true,
+    "clip": {
+      "x": 142,
+      "y": 124,
+      "width": 1518,
+      "height": 574
+    },
+    "captured_at": "2026-12-05T22:01:35.527Z"
+  }
+]

@@ -23,9 +23,11 @@ Run cloud project code in QuantConnect Cloud, restoring projects separately. Lic
 
 The result report contains 204 ledger rows and 175 implementation names. Rankings are evidence-review heuristics, not investment recommendations. Native completion statuses remain as recorded. The 2023–2025 interval has already been inspected.
 
-## Screenshots
+## Results display report
 
-Actual browser screenshots are now being archived in results/screenshots. The first batch has 81 JPEG files; see its screenshot_manifest.csv for remaining capture work. See results/PUBLIC_RESULTS.md for confirmed public backtest links and the Strategy Library minimum-trades blocker.
+Open [strategy_showcase.html](results/strategy_showcase.html) for short strategy summaries, 9 complete chart/statistics panels for 3 representative runs, and the native audit across all 11 projects. The HTML embeds its images for offline viewing. Other runs have table/link evidence; their complete-panel captures remain pending. Superseded partial viewport/IDE images were removed from the current tree; previous commits retain them.
+
+All current screenshots are in one flat [screenshots](results/screenshots) directory. [native_browser_audit.json](results/native_browser_audit.json) preserves verified metrics, statuses and source links. See [PUBLIC_RESULTS.md](results/PUBLIC_RESULTS.md) for confirmed public runs and the Strategy Library blocker.
 
 ## Sources
 

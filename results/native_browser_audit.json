@@ -1,0 +1,677 @@
+{
+  "captured_date": "2026-12-05",
+  "runs": [
+    {
+      "project_id": "39741543",
+      "backtest_id": "c291153495e9a1ce641e6ec70bc68d08",
+      "name": "Barbara Original Decision Tree 2025",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "1.777",
+        "Compounding Annual Return": "48.584%",
+        "Total Orders": "78",
+        "Net Profit": "48.370%",
+        "Alpha": "0.206",
+        "Beta": "0.893",
+        "Total Fees": "$2092.31",
+        "Drawdown": "17.000%"
+      },
+      "public": true,
+      "url": "https://www.quantconnect.com/project/39741543/c291153495e9a1ce641e6ec70bc68d08",
+      "full_panel_screenshots": 3
+    },
+    {
+      "project_id": "39741543",
+      "backtest_id": "ba7b5bed19f6494cf1f3dac6b2f7e2dd",
+      "name": "Original lightgbm EW 2025 Both Return Definitions",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "1.025",
+        "Compounding Annual Return": "30.806%",
+        "Drawdown": "22.400%",
+        "Total Orders": "78",
+        "Net Profit": "30.678%",
+        "Alpha": "0.088",
+        "Beta": "0.979",
+        "Total Fees": "$1830.61"
+      },
+      "public": true,
+      "url": "https://www.quantconnect.com/project/39741543/ba7b5bed19f6494cf1f3dac6b2f7e2dd",
+      "full_panel_screenshots": 3
+    },
+    {
+      "project_id": "39741543",
+      "backtest_id": "c6918e06f1d74d6ada75d594fb8c6eba",
+      "name": "Original xgboost EW 2025 Both Return Definitions",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "1.059",
+        "Compounding Annual Return": "30.271%",
+        "Total Orders": "78",
+        "Net Profit": "30.145%",
+        "Alpha": "0.089",
+        "Beta": "0.906",
+        "Total Fees": "$2725.21",
+        "Drawdown": "21.400%"
+      },
+      "public": true,
+      "url": "https://www.quantconnect.com/project/39741543/c6918e06f1d74d6ada75d594fb8c6eba",
+      "full_panel_screenshots": 3
+    },
+    {
+      "project_id": "39741543",
+      "backtest_id": "983d4abf75b4b8f0d354dff4eda58386",
+      "name": "Retrospective Black Rabbit",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "1.777",
+        "Compounding Annual Return": "48.584%",
+        "Drawdown": "17.000%",
+        "Total Orders": "78",
+        "Net Profit": "48.370%",
+        "Alpha": "0.206",
+        "Beta": "0.893",
+        "Total Fees": "$2092.31"
+      },
+      "public": true,
+      "url": "https://www.quantconnect.com/project/39741543/983d4abf75b4b8f0d354dff4eda58386",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "39741543",
+      "backtest_id": "4c7b0e8fdefd34a5be371174d082e8f3",
+      "name": "Fat Fluorescent Orange Dog",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "1.777",
+        "Compounding Annual Return": "48.584%",
+        "Drawdown": "17.000%",
+        "Total Orders": "78",
+        "Net Profit": "48.370%",
+        "Alpha": "0.206",
+        "Beta": "0.893",
+        "Total Fees": "$2092.31"
+      },
+      "public": true,
+      "url": "https://www.quantconnect.com/project/39741543/4c7b0e8fdefd34a5be371174d082e8f3",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "39741543",
+      "backtest_id": "fe78ab90ffb560c5123a8f487a0d2b29",
+      "name": "Original Decision Tree EW 2025 Both Return Definitions",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "1.777",
+        "Compounding Annual Return": "48.584%",
+        "Drawdown": "17.000%",
+        "Total Orders": "78",
+        "Net Profit": "48.370%",
+        "Alpha": "0.206",
+        "Beta": "0.893",
+        "Total Fees": "$2092.31"
+      },
+      "public": true,
+      "url": "https://www.quantconnect.com/project/39741543/fe78ab90ffb560c5123a8f487a0d2b29",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "39731655",
+      "backtest_id": "5916f3bce0b53cc47852c3ac8fe344c1",
+      "name": "Decision Tree EW 2025 v2",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "1.776",
+        "Compounding Annual Return": "48.460%",
+        "Drawdown": "16.900%",
+        "Total Orders": "78",
+        "Net Profit": "48.246%",
+        "Alpha": "0.205",
+        "Beta": "0.891",
+        "Total Fees": "$2087.13"
+      },
+      "public": true,
+      "url": "https://www.quantconnect.com/project/39731655/5916f3bce0b53cc47852c3ac8fe344c1",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "39731655",
+      "backtest_id": "2a2d26477c56fe1bd4e61653cf647eea",
+      "name": "XGBoost EW 2025 v2",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "1.058",
+        "Compounding Annual Return": "30.196%",
+        "Drawdown": "21.300%",
+        "Total Orders": "78",
+        "Net Profit": "30.071%",
+        "Alpha": "0.089",
+        "Beta": "0.904",
+        "Total Fees": "$2718.46"
+      },
+      "public": true,
+      "url": "https://www.quantconnect.com/project/39731655/2a2d26477c56fe1bd4e61653cf647eea",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "39731655",
+      "backtest_id": "b5f79fbb47142d47d345f8ddbb2d955a",
+      "name": "LightGBM EW 2025 v2",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "1.024",
+        "Compounding Annual Return": "30.730%",
+        "Drawdown": "22.300%",
+        "Total Orders": "78",
+        "Net Profit": "30.602%",
+        "Alpha": "0.088",
+        "Beta": "0.976",
+        "Total Fees": "$1826.07"
+      },
+      "public": true,
+      "url": "https://www.quantconnect.com/project/39731655/b5f79fbb47142d47d345f8ddbb2d955a",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "39731655",
+      "backtest_id": "fb568eb885e028b58825af9da5fae12d",
+      "name": "SPY matched holding 2025 v3",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "0.568",
+        "Compounding Annual Return": "17.887%",
+        "Drawdown": "20.000%",
+        "Total Orders": "2",
+        "Net Profit": "17.816%",
+        "Alpha": "-0.001",
+        "Beta": "0.993",
+        "Total Fees": "$170.41"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/39731655/fb568eb885e028b58825af9da5fae12d",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "39731655",
+      "backtest_id": "706c2f82ce8becbb66944a03bdbb44bf",
+      "name": "SPY matched holding 2025 v2",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "0.568",
+        "Compounding Annual Return": "17.887%",
+        "Drawdown": "20.000%",
+        "Total Orders": "2",
+        "Net Profit": "17.816%",
+        "Alpha": "-0.001",
+        "Beta": "0.993",
+        "Total Fees": "$170.41"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/39731655/706c2f82ce8becbb66944a03bdbb44bf",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40256072",
+      "backtest_id": "f68a6f57e7111365bd4965cd03c0d5bd",
+      "name": "V3 LASSO Original Direction 2023 2025",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "0",
+        "Compounding Annual Return": "0%",
+        "Drawdown": "0%",
+        "Total Orders": "0",
+        "Net Profit": "0%",
+        "Alpha": "0",
+        "Beta": "0",
+        "Total Fees": "$0.00"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40256072/f68a6f57e7111365bd4965cd03c0d5bd",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40256430",
+      "backtest_id": "a230789ed4e8df6418a728028149aa25",
+      "name": "Minute Control LASSO 2023 2025",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "0",
+        "Compounding Annual Return": "0%",
+        "Drawdown": "0%",
+        "Total Orders": "0",
+        "Net Profit": "0%",
+        "Alpha": "0",
+        "Beta": "0",
+        "Total Fees": "$0.00"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40256430/a230789ed4e8df6418a728028149aa25",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40256430",
+      "backtest_id": "cd34a8e8238a90ad2980f63197ea67c0",
+      "name": "Minute SL10 TP20 Trail10 2023 2025",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "0",
+        "Compounding Annual Return": "0%",
+        "Drawdown": "0%",
+        "Total Orders": "0",
+        "Net Profit": "0%",
+        "Alpha": "0",
+        "Beta": "0",
+        "Total Fees": "$0.00"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40256430/cd34a8e8238a90ad2980f63197ea67c0",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "38981678",
+      "backtest_id": "bcc4cf34f8895ccb4a7f7d3eda9a7454",
+      "name": "Exact V3 Monthly Walk Forward Tree v1 2023 2025",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "1.672",
+        "Compounding Annual Return": "37.056%",
+        "Drawdown": "12.500%",
+        "Total Orders": "78",
+        "Net Profit": "37.017%",
+        "Alpha": "0.148",
+        "Beta": "0.682",
+        "Total Fees": "$11213.32"
+      },
+      "public": true,
+      "url": "https://www.quantconnect.com/project/38981678/bcc4cf34f8895ccb4a7f7d3eda9a7454",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "38981678",
+      "backtest_id": "989b52e515e3673581c30d731e58fdd1",
+      "name": "Barbara Exact V3 Saved Strategy 2025",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "-0.671",
+        "Compounding Annual Return": "1.494%",
+        "Drawdown": "7.600%",
+        "Total Orders": "3478",
+        "Net Profit": "4.547%",
+        "Alpha": "-0.053",
+        "Beta": "0.135",
+        "Total Fees": "$109571.87"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/38981678/989b52e515e3673581c30d731e58fdd1",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "38981678",
+      "backtest_id": "834f7d39a67b0fdf9a7e605513325a35",
+      "name": "Smooth Sky Blue Jaguar",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "-0.671",
+        "Compounding Annual Return": "1.494%",
+        "Drawdown": "7.600%",
+        "Total Orders": "3478",
+        "Net Profit": "4.547%",
+        "Alpha": "-0.053",
+        "Beta": "0.135",
+        "Total Fees": "$109571.87"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/38981678/834f7d39a67b0fdf9a7e605513325a35",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "38981678",
+      "backtest_id": "5cbaff0bf47c584bd70110e06d1e7b36",
+      "name": "Exact V3 Decision Tree Frozen 2024 Diagnostic",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "0",
+        "Compounding Annual Return": "0%",
+        "Drawdown": "0%",
+        "Total Orders": "0",
+        "Net Profit": "0%",
+        "Alpha": "0",
+        "Beta": "0",
+        "Total Fees": "$0.00"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/38981678/5cbaff0bf47c584bd70110e06d1e7b36",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "37643139",
+      "backtest_id": "95d7bec4c9263641392a843833d71647",
+      "name": "Geeky Asparagus Guanaco",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "0",
+        "Compounding Annual Return": "0%",
+        "Drawdown": "0%",
+        "Total Orders": "0",
+        "Net Profit": "0%",
+        "Alpha": "0",
+        "Beta": "0",
+        "Total Fees": "$0.00"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/37643139/95d7bec4c9263641392a843833d71647",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "37643139",
+      "backtest_id": "ec377217aaf761cd026bb975dd8fe01b",
+      "name": "Crying Orange Hornet",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "0",
+        "Compounding Annual Return": "0%",
+        "Drawdown": "0%",
+        "Total Orders": "0",
+        "Net Profit": "0%",
+        "Alpha": "0",
+        "Beta": "0",
+        "Total Fees": "$0.00"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/37643139/ec377217aaf761cd026bb975dd8fe01b",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "37643139",
+      "backtest_id": "c65df773f354c0012581114cb7d9fec2",
+      "name": "Well Dressed Red Orange Buffalo",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "0",
+        "Compounding Annual Return": "0%",
+        "Drawdown": "0%",
+        "Total Orders": "0",
+        "Net Profit": "0%",
+        "Alpha": "0",
+        "Beta": "0",
+        "Total Fees": "$0.00"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/37643139/c65df773f354c0012581114cb7d9fec2",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "37643139",
+      "backtest_id": "f9f1ab718eeb82393bc71607f48772cd",
+      "name": "Logical Tan Penguin",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "0",
+        "Compounding Annual Return": "0%",
+        "Drawdown": "0%",
+        "Total Orders": "0",
+        "Net Profit": "0%",
+        "Alpha": "0",
+        "Beta": "0",
+        "Total Fees": "$0.00"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/37643139/f9f1ab718eeb82393bc71607f48772cd",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "37643139",
+      "backtest_id": "22ef023aa25b87b54c4ff26e21178764",
+      "name": "Casual Violet Jellyfish",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "0",
+        "Compounding Annual Return": "0%",
+        "Drawdown": "0%",
+        "Total Orders": "0",
+        "Net Profit": "0%",
+        "Alpha": "0",
+        "Beta": "0",
+        "Total Fees": "$0.00"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/37643139/22ef023aa25b87b54c4ff26e21178764",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "37643139",
+      "backtest_id": "31e2d91c2eba7dc00e5bfe3b0de055f3",
+      "name": "Crawling Magenta Alligator",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "0",
+        "Total Orders": "2387"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/37643139/31e2d91c2eba7dc00e5bfe3b0de055f3",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40268808",
+      "backtest_id": "ce8d107fda5ee980a9c38c3ebe5f83bb",
+      "name": "ML LightGBM Validation Selected 2023 2025",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "-0.616",
+        "Total Orders": "952"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40268808/ce8d107fda5ee980a9c38c3ebe5f83bb",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40268808",
+      "backtest_id": "c30321f3094d384425cbdf240ca05125",
+      "name": "ML MLP Validation Selected 2023 2025",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "-0.586",
+        "Total Orders": "2774"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40268808/c30321f3094d384425cbdf240ca05125",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40268808",
+      "backtest_id": "ec3092621252df75a1add744b68b7214",
+      "name": "ML HistGB Validation Selected 2023 2025",
+      "status": "Runtime Error",
+      "metrics": {},
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40268808/ec3092621252df75a1add744b68b7214",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40268808",
+      "backtest_id": "8d38cd48d391927dd029a2e9a18ff090",
+      "name": "ML PLS Validation Selected 2023 2025",
+      "status": "Runtime Error",
+      "metrics": {},
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40268808/8d38cd48d391927dd029a2e9a18ff090",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40268808",
+      "backtest_id": "6b7055daca08ff9755999b520575a3f5",
+      "name": "ML PCR Validation Selected 2023 2025",
+      "status": "Runtime Error",
+      "metrics": {},
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40268808/6b7055daca08ff9755999b520575a3f5",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40268808",
+      "backtest_id": "f0521ffc798054ff22514401dfea4fea",
+      "name": "ML ExtraTrees Validation Selected 2023 2025",
+      "status": "Runtime Error",
+      "metrics": {},
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40268808/f0521ffc798054ff22514401dfea4fea",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40268808",
+      "backtest_id": "71bbf294e1983c3d560d9ee6ee2b1a65",
+      "name": "ML Lasso Validation Selected 2023 2025",
+      "status": "Runtime Error",
+      "metrics": {},
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40268808/71bbf294e1983c3d560d9ee6ee2b1a65",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40268808",
+      "backtest_id": "a0f27f1e37493922a426a5490367f28d",
+      "name": "ML ElasticNet Validation Selected 2023 2025",
+      "status": "Runtime Error",
+      "metrics": {},
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40268808/a0f27f1e37493922a426a5490367f28d",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40268808",
+      "backtest_id": "bc75b2d9216adc9a29c29f277f579480",
+      "name": "ML Ridge No Early Exit Control 2023 2025",
+      "status": "Runtime Error",
+      "metrics": {},
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40268808/bc75b2d9216adc9a29c29f277f579480",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40268808",
+      "backtest_id": "771377954089913c124b64265bd02853",
+      "name": "ML Ridge Validation Selected 2023 2025",
+      "status": "Runtime Error",
+      "metrics": {},
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40268808/771377954089913c124b64265bd02853",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40268808",
+      "backtest_id": "57244da3d06eef0a08a8134384feae3e",
+      "name": "ML OLS Validation Selected 2023 2025",
+      "status": "Runtime Error",
+      "metrics": {},
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40268808/57244da3d06eef0a08a8134384feae3e",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40272767",
+      "backtest_id": "a39de804700b4195c9c495671e429f8b",
+      "name": "OpenAP V3 VolumeTrend 2023 2025",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "-1.676",
+        "Total Orders": "945"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40272767/a39de804700b4195c9c495671e429f8b",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40272767",
+      "backtest_id": "d30c01fc8a154c67414dce3547848fdb",
+      "name": "OpenAP V3 MomSeasonShort 2023 2025",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "-0.996",
+        "Total Orders": "4919"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40272767/d30c01fc8a154c67414dce3547848fdb",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40272767",
+      "backtest_id": "e5c6b4cc5f259681d32099e784a597d2",
+      "name": "OpenAP V3 Mom12mOffSeason 2023 2025",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "-0.529",
+        "Total Orders": "3724"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40272767/e5c6b4cc5f259681d32099e784a597d2",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40272767",
+      "backtest_id": "6d677df15f01eaad60cc901dba05ba6d",
+      "name": "OpenAP V3 IntMom 2023 2025",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "-0.891",
+        "Total Orders": "3902"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40272767/6d677df15f01eaad60cc901dba05ba6d",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40272767",
+      "backtest_id": "10dd4544157b62ca0f1e5615a7bb36db",
+      "name": "OpenAP V3 Mom12m 2023 2025",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "-0.609",
+        "Total Orders": "1567"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40272767/10dd4544157b62ca0f1e5615a7bb36db",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "37643139",
+      "backtest_id": "91c27b8a0c19f98617a4a1112f09f573",
+      "name": "Muscular Violet Horse",
+      "status": "Runtime Error",
+      "metrics": {},
+      "public": false,
+      "url": "https://www.quantconnect.com/project/37643139/91c27b8a0c19f98617a4a1112f09f573",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40268808",
+      "backtest_id": "195b239d04e54d8ab7dd25e9ab4ebdae",
+      "name": "ML XGBoost Validation Selected 2023 2025",
+      "status": "Completed",
+      "metrics": {
+        "Compounding Annual Return": "2.226%",
+        "Sharpe Ratio": "-0.464",
+        "Drawdown": "11.300%",
+        "Total Orders": "1822",
+        "Net Profit": "6.838%"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40268808/195b239d04e54d8ab7dd25e9ab4ebdae",
+      "full_panel_screenshots": 0
+    },
+    {
+      "project_id": "40268808",
+      "backtest_id": "a9c58bfed0d875a7a5d29471f35956cd",
+      "name": "ML RandomForest Validation Selected 2023 2025",
+      "status": "Completed",
+      "metrics": {
+        "Sharpe Ratio": "-1.168",
+        "Total Orders": "2816"
+      },
+      "public": false,
+      "url": "https://www.quantconnect.com/project/40268808/a9c58bfed0d875a7a5d29471f35956cd",
+      "full_panel_screenshots": 0
+    }
+  ],
+  "excluded_record": "Sleepy Red Guanaco: stale previous-result ID; excluded rather than assign incorrect metrics.",
+  "screenshot_scope": "Only complete-panel captures retained in current screenshot directory. Other runs have table/link evidence; full-panel capture remains pending."
+}
