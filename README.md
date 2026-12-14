@@ -4,117 +4,117 @@ The complete display report is included below directly in this README. [Download
 
 Colombia-Factors · QuantConnect · browser evidence 2026-12-05
 
-## Complete strategy results report / 完整策略结果报告
+## Complete strategy results report / Complete strategy results report
 
-完整结果截图 + 策略 short summary。主图展示三种旧版冻结组合；下方保留全部 11 个项目的执行审计。
+Complete result screenshots and short strategy summaries. The main charts show three earlier frozen portfolios; the audit below covers all 11 projects.
 
-9 张完整面板截图 · 3 个代表运行 其余运行完整面板截图仍待补拍
+9 complete panel screenshots · 3 representative runs Complete panels for other runs remain pending
 
-### 之前的 return 确实更高，但不是同一项测试
+### Earlier returns were higher, but the tests are different
 
-旧版 Decision Tree 在 2025 年的 QC 平台 CAGR 为 **48.584%**、净累计收益为 **48.370%**；新版 2023–2025 XGBoost 执行回测 CAGR 为 **2.226%**。前者是固定 39 项资产持有，后者按模型保存仓位交易并承担换仓与退出成本，不能把差异单独归因于模型优劣。
+The earlier Decision Tree replay had a 2025 QC platform CAGR of  **48.584%** and a net cumulative return of  **48.370%**; the newer 2023–2025 XGBoost execution backtest had a CAGR of  **2.226%**. The former holds a fixed set of 39 assets; the latter trades saved model positions and incurs rebalancing and exit costs. The difference cannot be attributed to model quality alone.
 
-旧版 2025 区间已经被查看和比较，不是未触碰的 holdout；股票名单的历史生成时点尚未认证。QC 显示 44 个潜在参数并提示 Likely Overfitting。高收益回放是待复核的研究证据。
+The earlier 2025 period has already been inspected and compared, so it is not an untouched holdout. Historical stock-list formation dates have not been certified. QC detects 44 potential parameters and flags Likely Overfitting. The high-return replay remains research evidence requiring review.
 
 01 · 2025-01-02 → 2025-12-31 · project 39741543
 
-### Decision Tree · 固定股票 + ETF
+### Decision Tree · Frozen stocks + ETFs
 
 Completed · Public
 
 **QC CAGR: 48.584%** · **QC Sharpe: 1.777** · **Max drawdown: 17.0%** · **Orders: 78**
 
-20只固定股票与19只共同 ETF，初始等权配置；年初收盘入场，年末收盘退出。此回放期间不重训、不调仓；没有动态止盈止损规则。交易成本及公司行动计入平台执行。净累计收益 48.370%。
+Each portfolio starts with 20 fixed stocks and 19 shared ETFs at equal weights, enters at the beginning-of-year close, and exits at the year-end close. The replay does not retrain or rebalance during the holding period and has no dynamic take-profit or stop-loss rules. Platform execution includes trading costs and corporate actions. Net cumulative return: 48.370%.
 
-[打开公开 QuantConnect 原始结果 ↗](https://www.quantconnect.com/project/39741543/c291153495e9a1ce641e6ec70bc68d08)
+[Open original public QuantConnect results ↗](https://www.quantconnect.com/project/39741543/c291153495e9a1ce641e6ec70bc68d08)
 
-![Decision Tree · 固定股票 + ETF · 完整净值和日收益图](results/screenshots/39741543_c291153495e9a1ce641e6ec70bc68d08_equity.jpg)
+![Decision Tree · Frozen stocks + ETFs · Complete equity and daily-return chart](results/screenshots/39741543_c291153495e9a1ce641e6ec70bc68d08_equity.jpg)
 
-![Decision Tree · 固定股票 + ETF · 完整回撤图](results/screenshots/39741543_c291153495e9a1ce641e6ec70bc68d08_drawdown.jpg)
+![Decision Tree · Frozen stocks + ETFs · Complete drawdown chart](results/screenshots/39741543_c291153495e9a1ce641e6ec70bc68d08_drawdown.jpg)
 
 #### Trading summary
 
-Entry：2025-01-02 market-on-close。<br>Exit：2025-12-31 market-on-close。<br>Allocation：39项资产初始等权，股数取整与现金预留影响实际权重。<br>Benchmark：SPY。<br>Execution：分钟订阅、raw prices、IB cash brokerage。
+Entry: 2025-01-02 market-on-close.<br>Exit: 2025-12-31 market-on-close.<br>Allocation: 39 assets at equal initial weights; share rounding and cash reserves affect actual weights.<br>Benchmark: SPY.<br>Execution: minute subscriptions, raw prices, and an IB cash brokerage model.
 
-描述依据归档当前代码与界面成交统计；当前源码不等于历史版本认证。
+Descriptions are based on the current archived source and displayed execution statistics. Current source is not a certification of historical code versions.
 
-#### 持仓名单 / holdings
+#### Holdings
 
 Stocks: AMD, F, INTC, LUV, WBA, WDC, CRWD, WBD, SWKS, AMAT, DG, FMC, KLAC, LRCX, CVS, MU, NEM, TER, TPL, UAL
 
 Shared ETFs: XLK, XLF, XLE, XLV, XLI, XLU, XLP, XLY, XLB, VOX, IYR, BIL, SHY, IEF, TLT, GLD, SLV, USO, PDBC.
 
-#### 完整 QC statistics / 统计面板
+#### Complete QC statistics
 
-![Decision Tree · 固定股票 + ETF · 完整统计面板](results/screenshots/39741543_c291153495e9a1ce641e6ec70bc68d08_statistics.jpg)
+![Decision Tree · Frozen stocks + ETFs · Complete statistics panel](results/screenshots/39741543_c291153495e9a1ce641e6ec70bc68d08_statistics.jpg)
 
 02 · 2025-01-02 → 2025-12-31 · project 39741543
 
-### XGBoost · 固定股票 + ETF
+### XGBoost · Frozen stocks + ETFs
 
 Completed · Public
 
 **QC CAGR: 30.271%** · **QC Sharpe: 1.059** · **Max drawdown: 21.4%** · **Orders: 78**
 
-20只固定股票与19只共同 ETF，初始等权配置；年初收盘入场，年末收盘退出。此回放期间不重训、不调仓；没有动态止盈止损规则。交易成本及公司行动计入平台执行。净累计收益 30.145%。
+Each portfolio starts with 20 fixed stocks and 19 shared ETFs at equal weights, enters at the beginning-of-year close, and exits at the year-end close. The replay does not retrain or rebalance during the holding period and has no dynamic take-profit or stop-loss rules. Platform execution includes trading costs and corporate actions. Net cumulative return: 30.145%.
 
-[打开公开 QuantConnect 原始结果 ↗](https://www.quantconnect.com/project/39741543/c6918e06f1d74d6ada75d594fb8c6eba)
+[Open original public QuantConnect results ↗](https://www.quantconnect.com/project/39741543/c6918e06f1d74d6ada75d594fb8c6eba)
 
-![XGBoost · 固定股票 + ETF · 完整净值和日收益图](results/screenshots/39741543_c6918e06f1d74d6ada75d594fb8c6eba_equity.jpg)
+![XGBoost · Frozen stocks + ETFs · Complete equity and daily-return chart](results/screenshots/39741543_c6918e06f1d74d6ada75d594fb8c6eba_equity.jpg)
 
-![XGBoost · 固定股票 + ETF · 完整回撤图](results/screenshots/39741543_c6918e06f1d74d6ada75d594fb8c6eba_drawdown.jpg)
+![XGBoost · Frozen stocks + ETFs · Complete drawdown chart](results/screenshots/39741543_c6918e06f1d74d6ada75d594fb8c6eba_drawdown.jpg)
 
 #### Trading summary
 
-Entry：2025-01-02 market-on-close。<br>Exit：2025-12-31 market-on-close。<br>Allocation：39项资产初始等权，股数取整与现金预留影响实际权重。<br>Benchmark：SPY。<br>Execution：分钟订阅、raw prices、IB cash brokerage。
+Entry: 2025-01-02 market-on-close.<br>Exit: 2025-12-31 market-on-close.<br>Allocation: 39 assets at equal initial weights; share rounding and cash reserves affect actual weights.<br>Benchmark: SPY.<br>Execution: minute subscriptions, raw prices, and an IB cash brokerage model.
 
-描述依据归档当前代码与界面成交统计；当前源码不等于历史版本认证。
+Descriptions are based on the current archived source and displayed execution statistics. Current source is not a certification of historical code versions.
 
-#### 持仓名单 / holdings
+#### Holdings
 
 Stocks: WBD, SMCI, UAL, TSLA, ENPH, INTC, CRWD, WDC, WBA, CZR, LW, ALB, AVGO, AXON, MU, DXCM, PARA, FSLR, CVS, LULU
 
 Shared ETFs: XLK, XLF, XLE, XLV, XLI, XLU, XLP, XLY, XLB, VOX, IYR, BIL, SHY, IEF, TLT, GLD, SLV, USO, PDBC.
 
-#### 完整 QC statistics / 统计面板
+#### Complete QC statistics
 
-![XGBoost · 固定股票 + ETF · 完整统计面板](results/screenshots/39741543_c6918e06f1d74d6ada75d594fb8c6eba_statistics.jpg)
+![XGBoost · Frozen stocks + ETFs · Complete statistics panel](results/screenshots/39741543_c6918e06f1d74d6ada75d594fb8c6eba_statistics.jpg)
 
 03 · 2025-01-02 → 2025-12-31 · project 39741543
 
-### LightGBM · 固定股票 + ETF
+### LightGBM · Frozen stocks + ETFs
 
 Completed · Public
 
 **QC CAGR: 30.806%** · **QC Sharpe: 1.025** · **Max drawdown: 22.4%** · **Orders: 78**
 
-20只固定股票与19只共同 ETF，初始等权配置；年初收盘入场，年末收盘退出。此回放期间不重训、不调仓；没有动态止盈止损规则。交易成本及公司行动计入平台执行。净累计收益 30.678%。
+Each portfolio starts with 20 fixed stocks and 19 shared ETFs at equal weights, enters at the beginning-of-year close, and exits at the year-end close. The replay does not retrain or rebalance during the holding period and has no dynamic take-profit or stop-loss rules. Platform execution includes trading costs and corporate actions. Net cumulative return: 30.678%.
 
-[打开公开 QuantConnect 原始结果 ↗](https://www.quantconnect.com/project/39741543/ba7b5bed19f6494cf1f3dac6b2f7e2dd)
+[Open original public QuantConnect results ↗](https://www.quantconnect.com/project/39741543/ba7b5bed19f6494cf1f3dac6b2f7e2dd)
 
-![LightGBM · 固定股票 + ETF · 完整净值和日收益图](results/screenshots/39741543_ba7b5bed19f6494cf1f3dac6b2f7e2dd_equity.jpg)
+![LightGBM · Frozen stocks + ETFs · Complete equity and daily-return chart](results/screenshots/39741543_ba7b5bed19f6494cf1f3dac6b2f7e2dd_equity.jpg)
 
-![LightGBM · 固定股票 + ETF · 完整回撤图](results/screenshots/39741543_ba7b5bed19f6494cf1f3dac6b2f7e2dd_drawdown.jpg)
+![LightGBM · Frozen stocks + ETFs · Complete drawdown chart](results/screenshots/39741543_ba7b5bed19f6494cf1f3dac6b2f7e2dd_drawdown.jpg)
 
 #### Trading summary
 
-Entry：2025-01-02 market-on-close。<br>Exit：2025-12-31 market-on-close。<br>Allocation：39项资产初始等权，股数取整与现金预留影响实际权重。<br>Benchmark：SPY。<br>Execution：分钟订阅、raw prices、IB cash brokerage。
+Entry: 2025-01-02 market-on-close.<br>Exit: 2025-12-31 market-on-close.<br>Allocation: 39 assets at equal initial weights; share rounding and cash reserves affect actual weights.<br>Benchmark: SPY.<br>Execution: minute subscriptions, raw prices, and an IB cash brokerage model.
 
-描述依据归档当前代码与界面成交统计；当前源码不等于历史版本认证。
+Descriptions are based on the current archived source and displayed execution statistics. Current source is not a certification of historical code versions.
 
-#### 持仓名单 / holdings
+#### Holdings
 
 Stocks: WBD, INTC, TSLA, ENPH, SMCI, CRWD, WDC, UAL, ALB, VST, PANW, WBA, NVDA, LW, NRG, LRCX, ON, FSLR, ADBE, CZR
 
 Shared ETFs: XLK, XLF, XLE, XLV, XLI, XLU, XLP, XLY, XLB, VOX, IYR, BIL, SHY, IEF, TLT, GLD, SLV, USO, PDBC.
 
-#### 完整 QC statistics / 统计面板
+#### Complete QC statistics
 
-![LightGBM · 固定股票 + ETF · 完整统计面板](results/screenshots/39741543_ba7b5bed19f6494cf1f3dac6b2f7e2dd_statistics.jpg)
+![LightGBM · Frozen stocks + ETFs · Complete statistics panel](results/screenshots/39741543_ba7b5bed19f6494cf1f3dac6b2f7e2dd_statistics.jpg)
 
-### Native run audit · 原生运行结果
+### Native run audit · Native execution results
 
-平台指标照录；— 代表尚未可靠读取。0订单不构成有效执行验证。表中重复运行保留记录，不当作独立成功证据。所有 Sharpe 均为 QC statistics/list 口径。
+Platform metrics are transcribed as displayed; an em dash means the value has not been reliably retrieved. Zero orders do not validate execution. Duplicate runs remain in the record but are not independent evidence of success. All Sharpe values use QC statistics or result-list conventions.
 
 | Project / run | Status | CAGR | Net return | Sharpe | DD | Orders | Evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -162,117 +162,117 @@ Shared ETFs: XLK, XLF, XLE, XLV, XLI, XLU, XLP, XLY, XLB, VOX, IYR, BIL, SHY, IE
 | 40268808<br>ML XGBoost Validation Selected 2023 2025 | Completed | 2.226% | 6.838% | -0.464 | 11.300% | 1822 | [QC ↗](https://www.quantconnect.com/project/40268808/195b239d04e54d8ab7dd25e9ab4ebdae)<br>table / link; panels pending |
 | 40268808<br>ML RandomForest Validation Selected 2023 2025 | Completed | — | — | -1.168 | — | 2816 | [QC ↗](https://www.quantconnect.com/project/40268808/a9c58bfed0d875a7a5d29471f35956cd)<br>table / link; panels pending |
 
-Crypto Sleepy Red Guanaco 未纳入：列表有运行，但详情曾返回上一个运行，ID与指标映射不可靠。Crawling Magenta Alligator 已确认2387订单，未读全收益指标，因此不补0。
+Crypto Sleepy Red Guanaco is excluded: it appears in the list, but its detail view previously returned the preceding run, making the ID-to-metric mapping unreliable. Crawling Magenta Alligator has 2,387 confirmed orders; unavailable return metrics are left blank rather than filled with zero.
 
-### 11 项目 · 策略与测试状态
+### 11 projects: strategies and test status
 
 #### Corrected ML grid · 2023–2025 40268808
 
-研究端保存模型目标仓位，Cloud 按目标交易；每日收盘检查止损、止盈、移动止损和持有期，触发后下一开盘退出。参数由运行设置/manifest 提供，不能用当前默认值代替历史设置。
+Research saves model target positions and Cloud trades those targets. Stop-loss, take-profit, trailing-stop, and holding-period conditions are checked at each daily close, with exits at the next open. Parameters come from run settings or the manifest; current defaults cannot substitute for historical settings.
 
-**Observed:** 13 runs：4 completed、9 runtime errors。4个完成运行的平台 Sharpe 均为负；研究模拟结果不等同平台执行结果。
+**Observed:** 13 runs: 4 completed and 9 runtime errors. All four completed runs have negative platform Sharpe ratios. Research simulations are distinct from platform execution results.
 
 [QuantConnect project ↗](https://www.quantconnect.com/project/40268808/code)
 
 #### OpenAP price factors · batch 1 40272767
 
-新增测试 Mom12m、IntMom、Mom12mOffSeason、MomSeasonShort、VolumeTrend 的可用价格数据改编；按 V3 研究输出仓位执行。
+Tests available-price-data adaptations of Mom12m, IntMom, Mom12mOffSeason, MomSeasonShort, and VolumeTrend, executing positions generated by V3 research.
 
-**Observed:** 5 completed；平台 Sharpe 均为负。不是五个因子在所有市场/样本都无效的证明。
+**Observed:** 5 completed; all platform Sharpe ratios are negative. This does not establish that the five factors are ineffective in every market or sample.
 
 [QuantConnect project ↗](https://www.quantconnect.com/project/40272767/code)
 
 #### Reference V3 / initial ML audit 40268485
 
-保留模板与初始 ML 审计研究代码，作为后续修正版的参照。
+Preserves the template and initial ML audit research code as a reference for subsequent corrections.
 
-**Observed:** 浏览器结果列表为空；研究 notebook 不代表已有原生回测完成。
+**Observed:** The browser result list is empty. A research notebook does not establish that a native backtest completed.
 
 [QuantConnect project ↗](https://www.quantconnect.com/project/40268485/code)
 
 #### Inventory151 / FF6 / LASSO 40256072
 
-股票特征与 FF6 滞后控制参与研究模型，V3 从保存仓位读取交易。FF6 控制不是六个可直接排序所有股票的横截面特征。
+Stock features and lagged FF6 controls enter the research model; V3 reads saved positions for execution. FF6 controls are not six cross-sectional features that directly rank all stocks.
 
-**Observed:** 1 completed，但0订单、0收益；不能作为可交易策略通过验证。
+**Observed:** 1 completed, but with zero orders and zero returns; this does not validate a tradable strategy.
 
 [QuantConnect project ↗](https://www.quantconnect.com/project/40256072/code)
 
 #### LASSO entry / exit risk 40256430
 
-分钟级执行控制及 SL10 / TP20 / Trail10 版本：10%止损、20%止盈、10个百分点移动回撤退出。
+Minute-level execution control and an SL10 / TP20 / Trail10 variant: a 10% stop-loss, 20% take-profit, and trailing exit after a 10-percentage-point decline in position return from its peak.
 
-**Observed:** 2 completed，但均0订单；尚无实际触发/成交层面的风控验证。
+**Observed:** 2 completed, both with zero orders; risk controls have not been validated through actual triggers and fills.
 
 [QuantConnect project ↗](https://www.quantconnect.com/project/40256430/code)
 
 #### All Factor LASSO · initial project 40255932
 
-初始全因子 LASSO 工作区；保留源代码与研究过程，不能从项目名称推断覆盖全部清单。
+The initial all-factor LASSO workspace preserves source and research history. Its name does not establish coverage of the entire inventory.
 
-**Observed:** 浏览器结果列表为空。
+**Observed:** The browser result list is empty.
 
 [QuantConnect project ↗](https://www.quantconnect.com/project/40255932/code)
 
 #### V3 clone / saved-position diagnostics 38981678
 
-包含保存仓位的 V3 执行、冻结名单诊断及一个高收益 Tree 运行。不能仅根据 Monthly Walk Forward 的名称认定它实际完成逐月训练。
+Contains saved-position V3 execution, frozen-list diagnostics, and a high-return Tree run. The name Monthly Walk Forward alone does not establish that monthly training actually occurred.
 
-**Observed:** 4 completed；1个高收益运行公开，但训练过程及日期仍待与历史代码核对；2个执行运行 Sharpe 为负，1个零订单。
+**Observed:** 4 completed: one high-return run is public, but its training process and dates require reconciliation with historical code; two execution runs have negative Sharpe ratios and one has zero orders.
 
 [QuantConnect project ↗](https://www.quantconnect.com/project/38981678/code)
 
 #### Frozen ML portfolios · 2025 39741543
 
-20只固定股票 + 19只共同 ETF，初始等权；2025-01-02 收盘买入、2025-12-31 收盘退出，期间不重新训练或调仓。DT / XGBoost / LightGBM 的差异主要在固定股票名单。
+20 fixed stocks plus 19 shared ETFs, initially equal-weighted; enter at the close on 2025-01-02 and exit at the close on 2025-12-31, without retraining or rebalancing in between. DT, XGBoost, and LightGBM primarily differ in their fixed stock lists.
 
-**Observed:** 6 completed；三类组合及重复运行已公开。完整图片：3个代表运行 × 3个面板。
+**Observed:** 6 completed; the three portfolio types and duplicate runs are public. Complete screenshots cover three representative runs with three panels each.
 
 [QuantConnect project ↗](https://www.quantconnect.com/project/39741543/code)
 
 #### Frozen Top 3 + SPY control 39731655
 
-旧版三种 ML 股票名单的等权回放，并与相同持有期 SPY 控制比较。该项目的 v2 运行与主项目有轻微执行差异。
+Equal-weight replays of the three earlier ML stock lists, compared with SPY over the same holding period. This project's v2 runs have minor execution differences from the main project.
 
-**Observed:** 5 completed；3个 ML 运行已公开，2个 SPY 控制保留作比较。
+**Observed:** 5 completed; three ML runs are public and two SPY controls are retained for comparison.
 
 [QuantConnect project ↗](https://www.quantconnect.com/project/39731655/code)
 
 #### Official Factor Research Template v3 38585145
 
-团队 V3 参考模板：因子计算、研究检验、保存仓位、平台扣费执行。用作方法与接口参照。
+The team's V3 reference template covers factor calculation, research checks, saved positions, and platform execution after costs. It serves as a methodology and interface reference.
 
-**Observed:** 浏览器结果列表为空；模板本身不是一项收益结果。
+**Observed:** The browser result list is empty; the template itself is not a return result.
 
 [QuantConnect project ↗](https://www.quantconnect.com/project/38585145/code)
 
 #### Crypto Factor Research · diagnostics 37643139
 
-历史加密因子研究与执行诊断。当前截图/结果不能代替另一 crypto momentum 聊天中的策略记录。
+Historical crypto-factor research and execution diagnostics. These screenshots and results do not replace the strategy records from the separate crypto momentum conversation.
 
-**Observed:** 8 runs：7 completed、1 runtime error；5个完成运行零订单，另有2387订单运行指标不完整；Sleepy 的运行ID未可靠核对，因此不填收益。
+**Observed:** 8 runs: 7 completed and 1 runtime error. Five completed runs have zero orders; a 2,387-order run has incomplete metrics. Sleepy's run ID has not been reliably reconciled, so its returns are not reported.
 
 [QuantConnect project ↗](https://www.quantconnect.com/project/37643139/code)
 
-### 因子覆盖与下一步
+### Factor coverage and next steps
 
-**151 清单：137项历史测试/改编匹配，14项尚未测试。** 这不是137项通过，也不是151项全部进入模型。ML 面板为41个股票特征改编 + 6个滞后 FF 控制：市场、规模、价值、盈利、投资、动量。
+**Inventory of 151: 137 historical test/adaptation matches and 14 not yet tested.** These are not 137 passes, and not all 151 inputs enter the model. The ML panel contains 41 stock-feature adaptations plus six lagged FF controls: market, size, value, profitability, investment, and momentum.
 
-未测：EarningsStreak, AnnouncementReturn, MS, retConglomerate, Mom6mJunk, GrAdExp, BetaLiquidityPS, ProbInformedTrading, OrderBacklog, BrandInvest, OrderBacklogChg, AdExp, FR, PredictedFE。
+Not yet tested: EarningsStreak, AnnouncementReturn, MS, retConglomerate, Mom6mJunk, GrAdExp, BetaLiquidityPS, ProbInformedTrading, OrderBacklog, BrandInvest, OrderBacklogChg, AdExp, FR, PredictedFE.
 
-#### 新增5个价格因子：含义
+#### Definitions of the five added price factors
 
-Mom12m：过去12个月动量。IntMom：中期动量。Mom12mOffSeason：剔除季节性部分的12个月动量。MomSeasonShort：短窗口季节性动量。VolumeTrend：成交量趋势。具体窗口、符号与构造以归档实现为准，不能自动视为论文精确复现。
+Mom12m: prior 12-month momentum. IntMom: intermediate-term momentum. Mom12mOffSeason: 12-month momentum excluding the seasonal component. MomSeasonShort: short-window seasonal momentum. VolumeTrend: trading-volume trend. Exact windows, signs, and construction follow the archived implementations; they are not automatically exact paper replications.
 
-优先修复缺失的 Object Store 仓位文件，再重跑9个错误模型；排查 LASSO 的0订单执行链。之后冻结参数，在未用于选择的新区间评估，并比较相同区间、相同成本下的 SPY 和冻结组合。增加交易应来自有经济含义的调仓规则。
+First restore missing Object Store position files and rerun the nine failed model runs, then investigate the zero-order LASSO execution pipeline. Next freeze parameters and evaluate on a new period not used for selection, comparing SPY and frozen portfolios over the same dates and with consistent costs. Additional trades should come from economically motivated rebalancing rules.
 
-HistGB 实际报错为初始化时缺少 positions payload；运行失败不等于模型收益失败。当前风控代码可配置止损/止盈/移动止损/最大持有期，但未在这里宣称所有参数网格都完成了平台回测。
+The observed HistGB error was a missing positions payload at initialization. An execution failure is not evidence of poor model returns. Current risk-control code supports configurable stop-loss, take-profit, trailing-stop, and maximum holding periods; this report does not claim that every parameter grid completed platform backtesting.
 
-### Public 与 Strategy Library
+### Public visibility and Strategy Library
 
-**10个历史运行已确认公开**，其中含重复回放。Strategy Library 的发布尝试被平台阻止：至少需要100笔 trades。三种主组合均78个 orders；orders 与 trades 不应混为一谈。未宣称已进入 Library。
+**10 historical runs are confirmed public**, including duplicate replays. The platform blocked the Strategy Library publication attempt because it requires at least 100 trades. Each main portfolio has 78 orders; orders and trades are different measures. No Strategy Library publication is claimed.
 
-本报告内嵌9张 JPEG，不依赖外部图片即可离线打开；图像按原始比例显示，未用固定高度裁切。完整面板仅覆盖3个代表运行，其余项目以审计表和平台链接呈现，未标为截图完成。
+The HTML report embeds nine JPEGs for offline viewing without external image dependencies. Images preserve their aspect ratios and are not cropped to fixed heights. Complete panels cover only three representative runs; other projects have audit-table entries and platform links and are not marked as screenshot-complete.
 
 Source: QuantConnect browser results observed 2026-12-05; current source archive 2026-12-04. Screenshot identity: project + backtest + panel. Report: Barbara / Colombia-Factors.
 

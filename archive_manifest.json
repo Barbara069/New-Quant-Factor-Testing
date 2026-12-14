@@ -10,8 +10,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 24259,
-      "sha256": "4d0c63a04138099893485741b37758face89cb32c19f3fa29fde6af25f65d46e",
+      "bytes": 26464,
+      "sha256": "09c6b3b52e5d76e625c287d4af1204fdda1d25eade5a2f18424ae67534f3f8f2",
       "binary": false
     },
     {
@@ -4582,8 +4582,8 @@
     },
     {
       "path": "results/strategy_showcase.html",
-      "bytes": 532819,
-      "sha256": "39edd50da0ced287f29ba88fd5ef6ed3e95a083c62e3472d45817810ea60a268",
+      "bytes": 534995,
+      "sha256": "92c7be2d226eb2e70f4f171fa3fd665debc122813c868c24ce19fbe38829bdaa",
       "binary": false
     },
     {
@@ -4606,8 +4606,8 @@
     },
     {
       "path": "scripts/build_strategy_showcase.py",
-      "bytes": 20935,
-      "sha256": "658880521c9a474daadaf84ed5f765ea3cb142c1315b937c87223610fe5a35b1",
+      "bytes": 22717,
+      "sha256": "da380cad57538aca1194050d4b510b79e07b677e5023cc9f62ebe2a4f41cea3c",
       "binary": false
     },
     {
